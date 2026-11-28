@@ -1,0 +1,51 @@
+# Dados: baixados pelos notebooks, nunca versionados
+data/
+cache/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.parquet
+
+# Imagens: só as figuras geradas pelos notebooks entram no repositório
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.heic
+!figures/*.png
+
+# Pesos de modelos e caches
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+hf_cache/
+.cache/
+
+# Segredos
+.env
+.env.*
+kaggle.json
+*.key
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

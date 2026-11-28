@@ -1,0 +1,26 @@
+# Dependências dos notebooks (Python 3.11+; testado no Google Colab).
+# As versões exatas usadas nos experimentos ficam anotadas na Sessão 0 de cada notebook.
+
+# Dados, análise e gráficos
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+opencv-python-headless
+scikit-learn
+tqdm
+
+# Modelos
+torch
+torchvision
+transformers>=4.57
+accelerate
+diffusers
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# Download de dados
+datasets
+huggingface_hub
+roboflow
+requests
