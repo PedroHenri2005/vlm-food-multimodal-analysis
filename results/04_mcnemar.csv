@@ -1,0 +1,3 @@
+model_a,model_b,dataset,n,a_only,b_only,p_value
+qwen3-vl-8b,qwen3-vl-4b,aigen,200,4,15,0.0192
+qwen3-vl-8b,qwen3-vl-4b,food101,200,9,22,0.0294

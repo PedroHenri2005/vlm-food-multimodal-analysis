@@ -1,0 +1,12 @@
+method,dataset,n,accuracy,accuracy_ci_low,accuracy_ci_high,recall,recall_ci_low,recall_ci_high,precision,precision_ci_low,precision_ci_high,f1,tp,fp,fn,tn,pred_ai_rate
+metadados: sem EXIF -> gerada (bruto),food101,200,0.985,0.9568,0.9949,1.0,0.963,1.0,0.9709,0.9178,0.99,0.9852,100,3,0,97,0.515
+metadados: não-JPEG -> gerada (bruto),food101,200,1.0,0.9812,1.0,1.0,0.963,1.0,1.0,0.963,1.0,1.0,100,0,0,100,0.5
+metadados: sem EXIF -> gerada (normalizado),food101,200,0.5,0.4314,0.5686,1.0,0.963,1.0,0.5,0.4314,0.5686,0.6667,100,100,0,0,1.0
+metadados: não-JPEG -> gerada (normalizado),food101,200,0.5,0.4314,0.5686,0.0,0.0,0.037,,,,0.0,0,0,100,100,0.0
+frequência: regressão logística (5 partes),food101,200,0.895,0.8448,0.9303,0.91,0.8377,0.9519,0.8835,0.8073,0.9321,0.8966,91,12,9,88,0.515
+metadados: sem EXIF -> gerada (bruto),aigen,200,0.0,0.0,0.0188,0.0,0.0,0.037,0.0,0.0,0.037,0.0,0,100,100,0,0.5
+metadados: não-JPEG -> gerada (bruto),aigen,200,1.0,0.9812,1.0,1.0,0.963,1.0,1.0,0.963,1.0,1.0,100,0,0,100,0.5
+metadados: sem EXIF -> gerada (normalizado),aigen,200,0.5,0.4314,0.5686,1.0,0.963,1.0,0.5,0.4314,0.5686,0.6667,100,100,0,0,1.0
+metadados: não-JPEG -> gerada (normalizado),aigen,200,0.5,0.4314,0.5686,0.0,0.0,0.037,,,,0.0,0,0,100,100,0.0
+frequência: regressão logística (5 partes),aigen,200,0.865,0.8107,0.9055,0.86,0.7786,0.9147,0.8687,0.7882,0.9216,0.8643,86,13,14,87,0.495
+frequência: treino Food-101 -> teste AiGen,aigen,200,0.57,0.5007,0.6367,0.71,0.6146,0.7899,0.5547,0.4682,0.6379,0.6228,71,57,29,43,0.64
