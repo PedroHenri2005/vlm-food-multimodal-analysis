@@ -43,6 +43,20 @@ __pycache__/
 .venv/
 venv/
 
+# LaTeX (relatório): arquivos auxiliares da compilação; as figuras em relatorio/figuras/ são cópias (ignoradas pelo
+# *.png acima) geradas por relatorio/gerar_tabelas.py
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
 # Sistema e editor
 .DS_Store
 Thumbs.db

@@ -1,0 +1,89 @@
+% Relatório final --- MAC0215 (Atividade Curricular em Pesquisa), IME-USP, 2º semestre de 2026.
+% Compilação: Overleaf (pdfLaTeX + Biber). Antes de enviar ao Overleaf, rode `python relatorio/gerar_tabelas.py`
+% na raiz do repositório: ele gera tabelas/ (a partir de results/ e docs/cronograma.md) e copia as figuras para figuras/.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=10,uniquelist=false]{biblatex}
+\usepackage[hidelinks]{hyperref}
+
+\addbibresource{referencias.bib}
+\graphicspath{{figuras/}}
+\input{tabelas/numeros.tex}
+
+\newcommand{\repo}{\url{https://github.com/PedroHenri2005/vlm-food-multimodal-analysis}}
+
+\title{Análise multimodal usando \emph{Vision-Language Models}\\no contexto de \emph{food delivery}}
+\author{Pedro Henrique Rocha de Jesus\\[2pt]
+  \small MAC0215 -- Atividade Curricular em Pesquisa\\
+  \small Instituto de Matemática e Estatística, Universidade de São Paulo\\
+  \small Repositório: \repo}
+\date{2º semestre de 2026}
+
+\begin{document}
+\maketitle
+
+% ======================================================================================================================
+\begin{abstract}
+\textit{[Resumo --- redigido por último, na etapa 4.]}
+\end{abstract}
+
+% ======================================================================================================================
+\section{Introdução}
+\label{sec:introducao}
+\textit{[Contexto, motivação, pergunta de pesquisa e os três eixos --- etapa 4.]}
+
+% ======================================================================================================================
+\section{Materiais e métodos}
+\label{sec:metodos}
+\textit{[Etapa 2: datasets e licenças; modelos; protocolo de avaliação (amostragem, sementes, decodificação gulosa,
+saída em JSON validada); métricas (acurácia, precisão, recall, F1, matriz de confusão, Wilson, McNemar); desenho de
+cada eixo; baselines; ferramentas e ambiente de execução.]}
+
+% ======================================================================================================================
+\section{Resultados e discussão}
+\label{sec:resultados}
+\textit{[Etapa 3: resultados por eixo e discussão de viabilidade.]}
+
+\input{tabelas/benchmark.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{06_benchmark_accuracy.png}
+  \caption{Acurácia dos dois VLMs por tarefa, com os intervalos de Wilson de 95\%, o acaso (traço cinza) e o
+  baseline clássico treinado (X preto). Fonte: \texttt{figures/06\_benchmark\_accuracy.png}.}
+  \label{fig:benchmark}
+\end{figure}
+
+\input{tabelas/custo.tex}
+
+% ======================================================================================================================
+\section{Conclusão}
+\label{sec:conclusao}
+\textit{[Etapa 4: resposta à pergunta de viabilidade, limitações e próximos passos.]}
+
+% ======================================================================================================================
+\section{Histórico de atividades}
+\label{sec:historico}
+As atividades somam \textbf{\horasTotal{} horas}, distribuídas entre agosto e novembro de 2026, conforme o cronograma
+do projeto (\texttt{docs/cronograma.md} no repositório). Reuniões e a redação deste relatório não estão incluídas,
+conforme as regras da disciplina. Cada tarefa aponta para o artefato do repositório que a cumpre.
+
+\input{tabelas/historico.tex}
+
+% ======================================================================================================================
+\printbibliography[title={Referências}]
+
+\end{document}

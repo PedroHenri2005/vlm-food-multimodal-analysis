@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Custo de inferência por notebook: tempo mediano por imagem (sem a chamada de aquecimento), memória dos pesos e razão de tempo 4B/8B (comparável só dentro do mesmo notebook, com a mesma GPU e o mesmo prompt). Fonte: \texttt{results/06\_cost\_summary.csv}.}
+\label{tab:custo}
+\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X l l r r r}
+\toprule
+\textbf{NB} & \textbf{Tarefa} & \textbf{GPU} & \textbf{Modelo} & \textbf{s/imagem} & \textbf{Pesos (GB)} & \textbf{4B/8B} \\
+\midrule
+02 & reconhecimento (lista de 101 classes) & A100 & qwen3-vl-8b & 1,06 & 17,5 & 0,98 \\
+02 & reconhecimento (lista de 101 classes) & A100 & qwen3-vl-4b & 1,04 & 8,9 & 0,98 \\
+03 & item faltante (pergunta de presença) & L4 & qwen3-vl-8b & 0,53 & 17,5 & 0,68 \\
+03 & item faltante (pergunta de presença) & L4 & qwen3-vl-4b & 0,36 & 8,9 & 0,68 \\
+04 & imagem de IA (real $\times$ gerada) & A100 & qwen3-vl-8b & 0,38 & 17,5 & 1,01 \\
+04 & imagem de IA (real $\times$ gerada) & A100 & qwen3-vl-4b & 0,39 & 8,9 & 1,01 \\
+05 & cozimento e qualidade & L4 & qwen3-vl-8b & 0,65 & 17,5 & 0,76 \\
+05 & cozimento e qualidade & L4 & qwen3-vl-4b & 0,50 & 8,9 & 0,76 \\
+\bottomrule
+\end{tabularx}
+\end{table}

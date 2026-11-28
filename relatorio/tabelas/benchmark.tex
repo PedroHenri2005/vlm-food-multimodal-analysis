@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Benchmark: acurácia dos dois VLMs (zero-shot) por tarefa, com o intervalo de Wilson de 95\% entre colchetes, o acaso, o baseline clássico treinado e o valor-p do teste de McNemar (8B $\times$ 4B). Fonte: \texttt{results/06\_benchmark\_summary.csv}.}
+\label{tab:benchmark}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r l l l r}
+\toprule
+\textbf{Tarefa} & \textbf{n} & \textbf{Acaso} & \textbf{Qwen3-VL-8B} & \textbf{Qwen3-VL-4B} & \textbf{Baseline} & \textbf{p} \\
+\midrule
+Reconhecimento \textperiodcentered{} Food-101 (top-1, 101 classes) & 101 & 1,0\% & 92,1\% {\scriptsize[85,1; 95,9]} & 94,1\% {\scriptsize[87,6; 97,2]} & --- & 0,727 \\
+Item faltante \textperiodcentered{} Brazilian \textperiodcentered{} blackout & 182 & 50,0\% & 88,5\% {\scriptsize[83,0; 92,3]} & 89,6\% {\scriptsize[84,3; 93,2]} & --- & 0,804 \\
+Item faltante \textperiodcentered{} Brazilian \textperiodcentered{} inpainting & 182 & 50,0\% & 87,9\% {\scriptsize[82,4; 91,9]} & 90,7\% {\scriptsize[85,6; 94,1]} & --- & 0,332 \\
+Item faltante \textperiodcentered{} FoodSeg103 \textperiodcentered{} blackout & 142 & 50,0\% & 79,6\% {\scriptsize[72,2; 85,4]} & 79,6\% {\scriptsize[72,2; 85,4]} & --- & 1,000 \\
+Item faltante \textperiodcentered{} FoodSeg103 \textperiodcentered{} inpainting & 142 & 50,0\% & 82,4\% {\scriptsize[75,3; 87,8]} & 82,4\% {\scriptsize[75,3; 87,8]} & --- & 1,000 \\
+Imagem de IA \textperiodcentered{} Food-101 $\times$ SDXL & 200 & 50,0\% & 87,5\% {\scriptsize[82,2; 91,4]} & 94,0\% {\scriptsize[89,8; 96,5]} & 89,5\% (frequência) & 0,029 \\
+Imagem de IA \textperiodcentered{} AiGen-FoodReview (DALL-E 2) & 200 & 50,0\% & 52,5\% {\scriptsize[45,6; 59,3]} & 58,0\% {\scriptsize[51,1; 64,6]} & 86,5\% (frequência) & 0,019 \\
+Ponto da carne (6 níveis) & 102 & 16,7\% & 19,6\% {\scriptsize[13,1; 28,4]} & 16,7\% {\scriptsize[10,7; 25,1]} & 35,3\% (cor HSV) & 0,250 \\
+Fruta fresca $\times$ estragada & 96 & 50,0\% & 91,7\% {\scriptsize[84,4; 95,7]} & 86,5\% {\scriptsize[78,2; 91,9]} & 81,3\% (cor HSV) & 0,227 \\
+\bottomrule
+\end{tabularx}
+\end{table}
