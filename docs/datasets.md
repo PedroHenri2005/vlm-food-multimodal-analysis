@@ -65,8 +65,9 @@ como **(medido no notebook 01)**.
 
 ## Conjunto sintético próprio (imagens geradas por IA)
 
-- **Fonte:** gerado no notebook 04 com um modelo de difusão (Stable Diffusion), a partir de classes do Food-101. O
-  modelo exato, o prompt, as sementes e o número de imagens ficam registrados no notebook.
+- **Fonte:** gerado no notebook 04 com o Stable Diffusion XL (`stabilityai/stable-diffusion-xl-base-1.0`): 100
+  imagens, uma para cada uma de 100 classes do Food-101 sorteadas com a semente 100, a partir do prompt *"a photo of
+  {prato}, food photography"*, com 1.024 px, 30 passos e uma semente fixa por imagem.
 - **Cuidado de método:** as imagens geradas são salvas em **JPEG, com o mesmo tamanho e a mesma qualidade** das
   imagens reais do Food-101. Sem isso, um classificador (ou o baseline de metadados e frequência) poderia aprender
   a diferença de formato, e não a diferença entre foto real e imagem gerada.
@@ -137,6 +138,6 @@ como **(medido no notebook 01)**.
 | [`Qwen/Qwen3-VL-4B-Instruct`](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) | VLM de comparação (notebooks 02 a 05) | Apache-2.0 | Qwen Team, ficha do modelo, 2025 |
 | Segment Anything, ViT-H ([repositório](https://github.com/facebookresearch/segment-anything)) | Segmentação dos itens (notebook 03) | Apache-2.0 | Kirillov et al., Segment Anything, arXiv:2304.02643, 2023 |
 | [`stable-diffusion-v1-5/stable-diffusion-inpainting`](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-inpainting) | Inpainting (notebook 03), espelho do repositório original descontinuado | CreativeML OpenRAIL-M | Rombach et al., High-Resolution Image Synthesis with Latent Diffusion Models, CVPR 2022 |
-| Modelo de geração de imagens (Stable Diffusion) | Conjunto sintético (notebook 04) | registrado no notebook 04 | registrado no notebook 04 |
+| [`stabilityai/stable-diffusion-xl-base-1.0`](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | Conjunto sintético: 100 imagens, 1.024 px, 30 passos (notebook 04) | CreativeML OpenRAIL++-M | Podell et al., SDXL, arXiv:2307.01952, 2023 |
 
 As versões exatas das bibliotecas usadas ficam anotadas na Sessão 0 de cada notebook.

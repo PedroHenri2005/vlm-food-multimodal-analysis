@@ -1,5 +1,6 @@
 # Dependências dos notebooks. Versões observadas no Google Colab em 28/11/2026
-# (Python 3.13, GPU NVIDIA A100, CUDA 13.0). Cada notebook também imprime as versões que usou na Sessão 0.
+# (Python 3.13, GPUs NVIDIA A100 e L4, CUDA 13.0). Cada notebook também imprime as versões que usou na Sessão 0.
+# O OpenCV variou entre as sessões do Colab (5.0.0 no notebook 01; 4.14.0 nos notebooks 03 e 05).
 
 # Dados, análise e gráficos
 numpy==2.4.6
@@ -7,7 +8,7 @@ pandas==2.2.3
 matplotlib==3.10.0
 seaborn==0.13.2
 pillow==11.3.0
-opencv-python-headless==5.0.0
+opencv-python-headless>=4.14
 scikit-learn==1.6.1
 scipy==1.16.3
 tqdm
@@ -17,7 +18,7 @@ torch==2.14.1
 torchvision
 transformers==5.22.1
 accelerate
-diffusers
+diffusers==0.42.1
 segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
 
 # Download de dados

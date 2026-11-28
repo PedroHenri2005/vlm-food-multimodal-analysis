@@ -95,8 +95,8 @@ Detection. *IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, 
 ### 2.2 Rokhva, Teimourpour e Soltani (2024) — MobileNetV2 para reconhecimento de comida
 
 **Referência.** ROKHVA, S.; TEIMOURPOUR, B.; SOLTANI, A. H. Computer vision in the food industry: Accurate,
-real-time, and automatic food recognition with pretrained MobileNetV2. *Food and Humanity*, 2024. arXiv:2405.11621.
-(Volume, número do artigo e DOI da versão em revista: a verificar.)
+real-time, and automatic food recognition with pretrained MobileNetV2. *Food and Humanity*, v. 3, art. 100378, 2024.
+DOI 10.1016/j.foohum.2024.100378 (dados conferidos no Crossref). Versão aberta: arXiv:2405.11621.
 
 - **Problema.** Reconhecer comida com precisão e rapidez, com baixo custo computacional e sem depender de
   aceleradores caros (Resumo; Seção 1).
@@ -271,10 +271,21 @@ A Confidence-Aware Hybrid Vision–Language Framework for Food Recognition and N
   2. os VLMs tendem a ser mais lentos e caros que classificadores supervisionados leves, o que favorece usá-los de
      forma seletiva.
 
+### 3.2 Referência adicional, usada no notebook 04
+
+O baseline de frequência do eixo de imagens geradas por IA segue Durall, Keuper e Keuper (2020). Eles mostram que
+redes geradoras baseadas em convoluções com *upsampling* não reproduzem a distribuição espectral das imagens naturais,
+e medem essa diferença com a integração azimutal do espectro de potência da transformada de Fourier, o mesmo atributo
+usado no notebook 04. Os resultados do projeto (comparação com o VLM e entre geradores) estão em
+[`resultados.md`](resultados.md).
+
 ---
 
 ## Referências
 
+- DURALL, R.; KEUPER, M.; KEUPER, J. Watch Your Up-Convolution: CNN Based Generative Deep Neural Networks Are Failing
+  to Reproduce Spectral Distributions. *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*,
+  p. 7890–7899, 2020. arXiv:2003.01826.
 - GÖZ, F. et al. A Confidence-Aware Hybrid Vision–Language Framework for Food Recognition and Nutritional
   Monitoring. *Nutrients*, v. 18, n. 15, p. 2449, 2026. DOI 10.3390/nu18152449.
 - KOH, G.; OH, H.-J.; NOH, J.; JEONG, W.-K. Synthetic Data Augmentation using Pre-trained Diffusion Models for
@@ -287,6 +298,7 @@ A Confidence-Aware Hybrid Vision–Language Framework for Food Recognition and N
 - REDMON, J.; DIVVALA, S.; GIRSHICK, R.; FARHADI, A. You Only Look Once: Unified, Real-Time Object Detection.
   *CVPR*, 2016. arXiv:1506.02640.
 - ROKHVA, S.; TEIMOURPOUR, B.; SOLTANI, A. H. Computer vision in the food industry: Accurate, real-time, and
-  automatic food recognition with pretrained MobileNetV2. *Food and Humanity*, 2024. arXiv:2405.11621.
+  automatic food recognition with pretrained MobileNetV2. *Food and Humanity*, v. 3, art. 100378, 2024.
+  DOI 10.1016/j.foohum.2024.100378.
 - ROMERO-TAPIADOR, S. et al. Are Vision-Language Models Ready for Dietary Assessment? Exploring the Next Frontier in
   AI-Powered Food Image Recognition. *CVPR Workshops*, 2025. DOI 10.1109/CVPRW67362.2025.00047.

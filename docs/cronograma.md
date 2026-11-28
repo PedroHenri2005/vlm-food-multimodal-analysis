@@ -36,7 +36,7 @@ Datasets públicos, primeiras implementações e os três eixos de estudo.
 | Itens faltantes: omissão sintética de itens (pixel zeroing e inpainting) | 4 | [`notebooks/03_missing_items.ipynb`](../notebooks/03_missing_items.ipynb) |
 | Itens faltantes: primeira verificação cruzada imagem × pedido com VLM | 2 | [`notebooks/03_missing_items.ipynb`](../notebooks/03_missing_items.ipynb) |
 | Imagens geradas por IA: conjunto real × sintético e primeiros testes com VLM | 5 | [`notebooks/04_ai_generated_images.ipynb`](../notebooks/04_ai_generated_images.ipynb) |
-| Cozimento e qualidade: segmentação de cor e textura (HSV) e primeiros testes com VLM | 4 | [`notebooks/05_cooking_and_freshness.ipynb`](../notebooks/05_cooking_and_freshness.ipynb) |
+| Cozimento e qualidade: segmentação da região e atributos de cor (HSV) e primeiros testes com VLM | 4 | [`notebooks/05_cooking_and_freshness.ipynb`](../notebooks/05_cooking_and_freshness.ipynb) |
 | Documentação dos notebooks do mês | 2 | Markdown explicativo dos notebooks 01 a 05 |
 | **Subtotal** | **40** | |
 
