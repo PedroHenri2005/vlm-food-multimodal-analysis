@@ -1,0 +1,10 @@
+tarefa,acc_8b,acc_4b,diff_4b_menos_8b,so_8b_acerta,so_4b_acerta,p_mcnemar,significativo_5pct,melhor
+Reconhecimento · Food-101 (101 classes),0.9208,0.9406,0.0198,3,5,0.7266,False,empate
+Item faltante · Brazilian · blackout,0.8846,0.8956,0.011,7,9,0.8036,False,empate
+Item faltante · Brazilian · inpainting,0.8791,0.9066,0.0275,6,11,0.3323,False,empate
+Item faltante · FoodSeg103 · blackout,0.7958,0.7958,0.0,8,8,1.0,False,empate
+Item faltante · FoodSeg103 · inpainting,0.8239,0.8239,0.0,5,5,1.0,False,empate
+Imagem de IA · Food-101 × SDXL,0.875,0.94,0.065,9,22,0.0294,True,4B
+Imagem de IA · AiGen (DALL-E 2),0.525,0.58,0.055,4,15,0.0192,True,4B
+Ponto da carne · 6 níveis,0.1961,0.1667,-0.0294,3,0,0.25,False,empate
+Fruta fresca × estragada,0.9167,0.8646,-0.0521,8,3,0.2266,False,empate
