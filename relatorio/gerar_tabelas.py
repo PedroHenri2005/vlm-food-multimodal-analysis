@@ -120,16 +120,18 @@ def build_history():
             cells = [c.strip() for c in l.strip().strip("|").split("|")]
             if "Subtotal" in cells[0]:
                 continue
-            task, hours, art = cells[0], int(cells[1]), cells[2]
+            task, hours, how, art = cells[0], int(cells[1]), cells[2], cells[3]
             sub += hours
-            body.append(f"{md_to_tex(task)} & {hours} & {md_to_tex(art)} \\\\")
+            body.append(f"{md_to_tex(task)} & {hours} & {md_to_tex(how)} & {md_to_tex(art)} \\\\")
         total += sub
-        lines += [r"\begin{table}[htbp]", r"\centering\small",
-                  rf"\caption{{Histórico de atividades: {tex(month.lower())} ({sub} h). {tex(desc)}}}",
+        lines += [r"\begin{table}[htbp]", r"\centering\scriptsize",
+                  rf"\caption{{Histórico de atividades: {tex(month.lower())} de 2026 ({sub} h). {tex(desc)}}}",
                   rf"\label{{tab:hist-{month.lower()}}}",
-                  r"\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r >{\raggedright\arraybackslash}p{5.2cm}}",
-                  r"\toprule", r"\textbf{Tarefa} & \textbf{Horas} & \textbf{Artefato no repositório} \\", r"\midrule",
-                  *body, r"\midrule", rf"\textbf{{Subtotal}} & \textbf{{{sub}}} & \\", r"\bottomrule",
+                  r"\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.9cm} r "
+                  r">{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.3cm}}",
+                  r"\toprule", r"\textbf{Atividade} & \textbf{Horas} & \textbf{Como foi feita} & "
+                  r"\textbf{Artefato no repositório} \\", r"\midrule",
+                  *body, r"\midrule", rf"\textbf{{Subtotal}} & \textbf{{{sub}}} & & \\", r"\bottomrule",
                   r"\end{tabularx}", r"\end{table}", ""]
     (OUT_TAB / "historico.tex").write_text("\n".join(lines), encoding="utf-8")
     return total
