@@ -1,0 +1,7 @@
+dataset,eixo,papel,n_imagens,n_classes,origem_da_contagem,observacoes,situacao
+Food-101,reconhecimento,principal,101000,101,metadados do Hugging Face,"partições: {'train': 75750, 'validation': 25250}",ok
+Brazilian Food Images,itens faltantes,principal,915,20,contagem de arquivos,pares imagem-máscara no training_set; 160 imagens no test_set,ok
+FoodSeg103,itens faltantes,generalização,7118,103,metadados do Hugging Face,"partições: {'train': 4983, 'validation': 2135}; classes sem contar o fundo",ok
+AiGen-FoodReview,imagens geradas por IA,generalização,20144,2,CSVs do Zenodo + zip,rótulo binário: autêntica × gerada,ok
+steak_doneness,cozimento e qualidade,principal,1234,6,anotações COCO,4296 regiões anotadas,ok
+Fresh and Rotten Fruits,cozimento e qualidade,generalização,3200,16,listagem do zip original,amostra guardada: 320 imagens,ok

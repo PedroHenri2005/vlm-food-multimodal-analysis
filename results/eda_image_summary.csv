@@ -1,0 +1,7 @@
+dataset,n_amostra,largura_mediana,altura_mediana,largura_min,largura_max,kb_mediano,pct_jpeg,pct_com_exif
+AiGen-FoodReview,200,256.0,256.0,180,300,111.7,50.0,50.0
+Brazilian Food Images,200,512.0,512.0,512,512,71.0,100.0,0.5
+Food-101,202,512.0,512.0,288,512,47.8,100.0,97.5
+FoodSeg103,200,512.0,384.0,256,1820,32.8,100.0,0.0
+Fresh and Rotten Fruits,320,2480.5,2399.5,433,4160,759.3499999999999,100.0,94.1
+steak_doneness,204,640.0,640.0,640,640,54.25,100.0,0.0

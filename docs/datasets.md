@@ -40,8 +40,9 @@ como **(medido no notebook 01)**.
 - **Fonte:** Mendeley Data, [doi:10.17632/7n36jtcpv3.2](https://data.mendeley.com/datasets/7n36jtcpv3/2), versão 2,
   publicada em 02/05/2023.
 - **Conteúdo:** 20 classes de pratos brasileiros. Cada imagem do `training_set` tem uma máscara de segmentação de
-  referência de **um** ingrediente (a classe da pasta). O conjunto também tem um `test_set`. Número de imagens e
-  tamanho: (medido no notebook 01).
+  referência de **um** ingrediente (a classe da pasta): são 915 pares imagem-máscara, de 16 a 97 por classe. O
+  `test_set` tem 160 imagens sem máscara. O zip tem cerca de 130 MB. As imagens têm 512×512 px, com fundo preto
+  (`results/eda_inventory.csv` e `results/eda_image_summary.csv`).
 - **Licença:** CC BY 4.0.
 - **Citação:** DE CARVALHO, M. A. Brazilian food images. Mendeley Data, v2, 2023. doi:10.17632/7n36jtcpv3.2.
 - **Uso:** segmentação com SAM comparada às máscaras de referência, omissão sintética do item e avaliação do VLM
@@ -89,9 +90,10 @@ como **(medido no notebook 01)**.
 
 - **Fonte:** Roboflow Universe,
   [`steakrecognition-aytoh/steak_doneness`](https://universe.roboflow.com/steakrecognition-aytoh/steak_doneness).
-- **Conteúdo:** 1.234 imagens de carne com 6 classes de ponto (*blue rare*, *rare*, *medium rare*, *medium*,
-  *medium well* e *well done*). A anotação é de **detecção, com polígonos**, e uma imagem pode ter várias regiões
-  anotadas.
+- **Conteúdo:** 1.234 imagens de carne (640×640 px) com 6 classes de ponto (*blue rare*, *rare*, *medium rare*,
+  *medium*, *medium well* e *well done*). O projeto é de **detecção**: cada região tem uma caixa (exportada em
+  formato COCO), e uma imagem pode ter várias regiões. São 4.296 regiões anotadas, com 2 regiões por imagem na
+  mediana (`results/eda_inventory.csv` e `results/eda_mask_coverage.csv`).
 - **Licença:** CC BY 4.0.
 - **Citação:** steakrecognition. steak_doneness Dataset. Roboflow Universe, Roboflow, nov. 2024. Disponível em:
   https://universe.roboflow.com/steakrecognition-aytoh/steak_doneness. Acesso em: 28 nov. 2026.
