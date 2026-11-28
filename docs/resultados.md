@@ -82,6 +82,30 @@ Fontes: [`04_baseline_metrics.csv`](../results/04_baseline_metrics.csv),
 
 Fontes: [`05_metrics.csv`](../results/05_metrics.csv) e [`05_predictions.csv`](../results/05_predictions.csv).
 
+### 2.5 Sensibilidade ao prompt (notebooks 04 a 06)
+
+Para saber se as duas falhas vinham do modelo ou da formulação do prompt, repetimos as duas tarefas com variações do
+prompt, nas mesmas imagens e com os dois modelos. O resultado oficial continua sendo o do prompt original (P0), fixado
+antes de ver os resultados.
+
+- **Ponto da carne.** O prompt original trazia o valor *medium rare* no exemplo de formato da resposta, o que ancora
+  parte das respostas: no 8B, só trocar o exemplo por um neutro reduziu as respostas *medium rare* de 90,2% para
+  58,8%. Mas a acurácia mudou pouco (de 19,6% para 21,6%). O melhor caso foi o 8B com a definição de cada ponto:
+  30,4% [22,3; 39,9], sem diferença significativa em relação ao P0 (p = 0,061) e ainda abaixo do baseline de cor
+  (35,3%). O 4B continuou
+  concentrado em *medium rare* em todas as variações (66,7% a 99,0% das respostas), com acurácia de 16,7% a 22,5%.
+- **AiGen-FoodReview.** Nenhuma das três variações (ordem invertida, procurar sinais de geração, informar que metade
+  das imagens é gerada) reduziu o viés para "real": no 8B, a acurácia ficou entre 51,0% e 54,5%; no 4B, duas
+  variações pioraram o resultado (53,5% e 53,0%, contra 58,0%; p = 0,049 e 0,021 antes da correção).
+- Nenhuma das 14 comparações com o P0 sobrevive à correção de Bonferroni. **As duas falhas são do modelo, e não do
+  prompt.**
+
+Fontes: [`06_prompt_sensitivity.csv`](../results/06_prompt_sensitivity.csv),
+[`05_prompt_sensitivity.csv`](../results/05_prompt_sensitivity.csv) e
+[`04_prompt_sensitivity.csv`](../results/04_prompt_sensitivity.csv).
+
+![Sensibilidade ao prompt](../figures/06_prompt_sensitivity.png)
+
 ---
 
 ## 3. Discussão: onde os VLMs são viáveis
@@ -128,8 +152,8 @@ corretas recebe um alarme falso. Não são viáveis, neste formato, como **detec
 - **Amostras pequenas:** de 96 a 200 imagens por tarefa; os intervalos de confiança têm de ±5 a ±10 pontos.
 - **Dados públicos e edições sintéticas:** nenhuma tarefa usa fotos reais de pedidos. Os itens faltantes são
   removidos artificialmente, e as imagens de IA vêm de dois geradores específicos.
-- **Um prompt por tarefa:** os resultados podem mudar com outra formulação. No ponto da carne, a lista de opções em
-  ordem pode favorecer a resposta do meio.
+- **Um prompt oficial por tarefa:** a sensibilidade ao prompt foi testada só nas duas tarefas em que os VLMs
+  falharam. No ponto da carne, o prompt original tinha um exemplo de formato que ancorava as respostas (seção 2.5).
 - **Uma família de modelos:** só o Qwen3-VL, em dois tamanhos.
 - **Confundidores conhecidos:** o estilo das imagens do SDXL; a baixa resolução dos recortes do steak; o fundo de
   estúdio das frutas; rótulos comunitários no steak_doneness.
@@ -137,8 +161,8 @@ corretas recebe um alarme falso. Não são viáveis, neste formato, como **detec
 
 ## 5. Próximos passos
 
-1. **Sensibilidade ao prompt** nas duas tarefas que falharam (opções em ordem aleatória, pedir uma descrição antes do
-   rótulo, definições explícitas de cada ponto), para separar o limite do modelo do efeito do prompt.
+1. **Sensibilidade ao prompt em todas as tarefas**, e não só nas duas que falharam, com exemplos de formato neutros
+   desde o início.
 2. **Outras famílias de VLMs**, abertas e comerciais, para saber se os padrões se repetem.
 3. **Fotos reais** de pedidos e de pratos servidos, com rótulos de especialistas.
 4. **Poucos exemplos ou ajuste fino** (*few-shot* ou *fine-tuning*) nas tarefas em que o zero-shot falha.

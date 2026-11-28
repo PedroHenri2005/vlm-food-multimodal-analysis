@@ -41,8 +41,9 @@ a acurácia acima do acaso e os testes de McNemar.
 notar um item que sumiu e reconhecer uma fruta estragada (aqui, acima de um baseline de cor treinado). Eles **não são
 viáveis** como detectores de imagens geradas por IA (acertam as do SDXL, mas ficam perto do acaso com as do DALL-E 2,
 por um viés forte para "real") nem para **gradações finas** como o ponto da carne (respondem quase sempre *medium
-rare*). Entre os dois, o **Qwen3-VL-4B** tem o melhor custo-benefício: acerta tanto quanto o 8B, ou mais, com metade
-da memória de GPU.
+rare*). Uma análise de sensibilidade ao prompt nessas duas tarefas mudou a forma das respostas, mas não o desempenho:
+as falhas são do modelo, e não da formulação da pergunta. Entre os dois, o **Qwen3-VL-4B** tem o melhor
+custo-benefício: acerta tanto quanto o 8B, ou mais, com metade da memória de GPU.
 
 A discussão completa, com as limitações e os próximos passos, está em [`docs/resultados.md`](docs/resultados.md).
 

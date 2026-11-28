@@ -32,7 +32,8 @@ FIGURES_USED = ["06_benchmark_accuracy.png", "06_benchmark_normalized.png", "06_
                 "eda_mask_coverage.png", "eda_hsv_steak.png", "02_food101_accuracy.png",
                 "03_edit_examples.png", "03_accuracy_by_condition.png", "03_sam_miou_by_class.png",
                 "04_examples.png", "04_comparison.png", "04_frequency_spectra.png",
-                "05_steak_examples.png", "05_steak_confusion.png", "05_comparison.png"]
+                "05_steak_examples.png", "05_steak_confusion.png", "05_comparison.png",
+                "05_prompt_sensitivity.png", "04_prompt_sensitivity.png", "06_prompt_sensitivity.png"]
 
 # chave da tarefa no CSV do notebook 06 -> (nome curto para macros, rótulo na tabela)
 TASKS = {
@@ -254,6 +255,101 @@ def build_segmentation_macros(macros):
         macros[f"amostra{key}"], macros[f"incluidos{key}"], macros[f"excluidos{key}"] = str(len(g)), str(inc), str(len(g) - inc)
 
 
+def frac(k, n):
+    return pct(k / n) + r"\%"
+
+
+def span(values):
+    """'a\\% a b\\%' com o menor e o maior valor (ou um valor só, se forem iguais)."""
+    lo, hi = min(values), max(values)
+    return pct(lo) + r"\%" if pct(lo) == pct(hi) else pct(lo) + r"\% a " + pct(hi) + r"\%"
+
+
+def build_axis_macros(macros):
+    """Números citados no texto da seção de resultados, recalculados a partir das contagens dos CSVs."""
+    # ---- notebook 03: itens faltantes (tp = remoção percebida; tn = original reconhecida como presente)
+    m03 = read_csv("03_metrics.csv")
+    for ds, key in (("brazilian", "Brz"), ("foodseg103", "Fs")):
+        rows = [r for r in m03 if r["dataset"] == ds]
+        rec = [int(r["tp"]) / (int(r["tp"]) + int(r["fn"])) for r in rows]
+        orig = [int(r["tn"]) / (int(r["tn"]) + int(r["fp"])) for r in rows]
+        prec = [int(r["tp"]) / (int(r["tp"]) + int(r["fp"])) for r in rows]
+        pairs = [float(r["pairs_correct"]) for r in rows]
+        macros[f"recallRange{key}"], macros[f"origRange{key}"] = span(rec), span(orig)
+        macros[f"precRange{key}"], macros[f"pairsRange{key}"] = span(prec), span(pairs)
+    # ---- notebook 04: imagens de IA
+    b04 = read_csv("04_baseline_metrics.csv")
+    pick = lambda ds, start: next(r for r in b04 if r["dataset"] == ds and r["method"].startswith(start))
+    for ds, key in (("food101", "Food"), ("aigen", "Aigen")):
+        for start, name in (("metadados: não-JPEG -> gerada (bruto)", "rawFormat"),
+                            ("metadados: sem EXIF -> gerada (bruto)", "rawExif"),
+                            ("metadados: não-JPEG -> gerada (normalizado)", "normFormat"),
+                            ("frequência: regressão logística", "freq")):
+            r = pick(ds, start)
+            n = int(r["n"])
+            macros[f"{name}{key}"] = frac(round(float(r["accuracy"]) * n), n)
+    r = pick("aigen", "frequência: treino Food-101")
+    lo, hi = wilson(round(float(r["accuracy"]) * 200), 200)
+    macros["freqCross"], macros["ciFreqCross"] = frac(round(float(r["accuracy"]) * 200), 200), f"[{pct(lo)}; {pct(hi)}]"
+    for r in read_csv("04_vlm_metrics.csv"):
+        key, mk = ("Food" if r["dataset"] == "food101" else "Aigen"), MODEL_KEY[r["model"]]
+        tp, fp, fn, tn = (int(r[c]) for c in ("tp", "fp", "fn", "tn"))
+        macros[f"aiRecall{key}{mk}"] = frac(tp, tp + fn)
+        macros[f"aiPrec{key}{mk}"] = frac(tp, tp + fp) if tp + fp else "---"
+        macros[f"aiRate{key}{mk}"] = frac(tp + fp, tp + fp + fn + tn)
+    # ---- notebook 05: cozimento e qualidade
+    levels = ["blue rare", "rare", "medium rare", "medium", "medium well", "well done"]
+    p05 = read_csv("05_predictions.csv")
+    for model, mk in MODEL_KEY.items():
+        g = [r for r in p05 if r["dataset"] == "steak" and r["model"] == model]
+        mr = sum(1 for r in g if r["pred_level"] not in ("", "nan") and levels[int(float(r["pred_level"]))] == "medium rare")
+        macros[f"mediumRare{mk}"], macros[f"nSteakPred{mk}"] = str(mr), str(len(g))
+    for r in read_csv("05_metrics.csv"):
+        ds = r["dataset"]
+        tag = "Base" if r["method"].startswith("baseline") else MODEL_KEY[r["method"].split()[1]]
+        if ds == "steak":
+            n = int(r["n"])
+            macros[f"pmSteak{tag}"] = frac(round(float(r["accuracy_pm1"]) * n), n)
+            macros[f"maeSteak{tag}"] = num(r["mae_levels"])
+            macros[f"signedSteak{tag}"] = num(r["mean_signed_error"]).replace("-", "$-$")
+        else:
+            tp, fp, fn = int(float(r["tp"])), int(float(r["fp"])), int(float(r["fn"]))
+            macros[f"fruitRecall{tag}"], macros[f"fruitPrec{tag}"] = frac(tp, tp + fn), frac(tp, tp + fp)
+            macros[f"fruitFp{tag}"] = str(fp)
+
+
+def build_sensitivity_macros(macros):
+    """Macros da sensibilidade ao prompt (notebooks 04 e 05). Variantes P0..P4 -> sufixos VA..VE."""
+    vkey = lambda v: "V" + "ABCDE"[int(v.split()[0][1])]
+    for fname, task in (("05_prompt_sensitivity.csv", "Steak"), ("04_prompt_sensitivity.csv", "Aigen")):
+        if not (RESULTS / fname).exists():
+            continue
+        rows = read_csv(fname)
+        for r in rows:
+            mk, vk = MODEL_KEY[r["model"]], vkey(r["variant"])
+            n = int(r["n"])
+            k = round(float(r["accuracy"]) * n)
+            lo, hi = wilson(k, n)
+            macros[f"sens{task}Acc{mk}{vk}"] = frac(k, n)
+            macros[f"sens{task}Ci{mk}{vk}"] = f"[{pct(lo)}; {pct(hi)}]"
+            macros[f"sens{task}P{mk}{vk}"] = num(r["p_vs_p0"], 3)
+            if task == "Steak":
+                macros[f"sensSteakMr{mk}{vk}"] = frac(round(float(r["frac_medium_rare"]) * n), n)
+                macros[f"sensSteakLevels{mk}{vk}"] = r["n_levels_used"]
+            else:
+                macros[f"sensAigenRate{mk}{vk}"] = frac(round(float(r["pred_ai_rate"]) * n), n)
+        exact = lambda r, col: round(float(r[col]) * int(r["n"])) / int(r["n"])  # a partir da contagem exata
+        for model, mk in MODEL_KEY.items():
+            g = [r for r in rows if r["model"] == model]
+            macros[f"sens{task}AccRange{mk}"] = span([exact(r, "accuracy") for r in g])
+            if task == "Steak":
+                macros[f"sensSteakMrRange{mk}"] = span([exact(r, "frac_medium_rare") for r in g])
+            else:
+                macros[f"sensAigenRateRange{mk}"] = span([exact(r, "pred_ai_rate") for r in g])
+        macros[f"sens{task}MinP"] = num(min(float(r["p_vs_p0"]) for r in rows if not r["variant"].startswith("P0")), 3)
+        macros[f"sens{task}NComp"] = str(sum(1 for r in rows if not r["variant"].startswith("P0")))
+
+
 def main():
     OUT_TAB.mkdir(exist_ok=True)
     OUT_FIG.mkdir(exist_ok=True)
@@ -264,6 +360,8 @@ def main():
     build_cost(macros)
     build_datasets(macros)
     build_segmentation_macros(macros)
+    build_axis_macros(macros)
+    build_sensitivity_macros(macros)
     lines = ["% Gerado por gerar_tabelas.py a partir de results/ e docs/cronograma.md. Não editar à mão."]
     for k, v in sorted(macros.items()):
         assert re.fullmatch(r"[A-Za-z]+", k), k

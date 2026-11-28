@@ -1,0 +1,1021 @@
+item_key,variant,model,truth,pred_level,json_ok,raw,correct
+steak|r000,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r002,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P0 · original,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P0 · original,qwen3-vl-8b,1,1.0,True,"{""doneness"": ""rare""}",True
+steak|r019,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r020,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r021,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r023,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r026,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r027,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r033,P0 · original,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r037,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r047,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r050,P0 · original,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r054,P0 · original,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r060,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r063,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P0 · original,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P0 · original,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r070,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r073,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r075,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r076,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r078,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r079,P0 · original,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r080,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P0 · original,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r082,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r084,P0 · original,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r086,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r087,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r089,P0 · original,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r091,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r092,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P0 · original,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r095,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r096,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P0 · original,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r098,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r099,P0 · original,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r100,P0 · original,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P0 · original,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r000,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r002,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P0 · original,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r019,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r020,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r021,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r023,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r026,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r027,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r033,P0 · original,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r037,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r047,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r050,P0 · original,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r054,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r055,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r060,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r063,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P0 · original,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r069,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r070,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r073,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r075,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r076,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r078,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r079,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r080,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r082,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r084,P0 · original,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r086,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r087,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r089,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r090,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r091,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r092,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r095,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r096,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r098,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r099,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r100,P0 · original,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r101,P0 · original,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r000,P1 · exemplo neutro,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r001,P1 · exemplo neutro,qwen3-vl-8b,0,3.0,True,"{""doneness"": ""medium""}",False
+steak|r002,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P1 · exemplo neutro,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r004,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P1 · exemplo neutro,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r009,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P1 · exemplo neutro,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P1 · exemplo neutro,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r017,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P1 · exemplo neutro,qwen3-vl-8b,1,1.0,True,"{""doneness"": ""rare""}",True
+steak|r019,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r020,P1 · exemplo neutro,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r021,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r023,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r026,P1 · exemplo neutro,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r027,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P1 · exemplo neutro,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r033,P1 · exemplo neutro,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P1 · exemplo neutro,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r037,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P1 · exemplo neutro,qwen3-vl-8b,2,1.0,True,"{""doneness"": ""rare""}",False
+steak|r044,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P1 · exemplo neutro,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r047,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P1 · exemplo neutro,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r050,P1 · exemplo neutro,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r054,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r060,P1 · exemplo neutro,qwen3-vl-8b,3,1.0,True,"{""doneness"": ""rare""}",False
+steak|r061,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r063,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r066,P1 · exemplo neutro,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r067,P1 · exemplo neutro,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r070,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r073,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r075,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r076,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r078,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r079,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r080,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r082,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P1 · exemplo neutro,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r084,P1 · exemplo neutro,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r086,P1 · exemplo neutro,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P1 · exemplo neutro,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r089,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r091,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r092,P1 · exemplo neutro,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P1 · exemplo neutro,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r095,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r096,P1 · exemplo neutro,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r098,P1 · exemplo neutro,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r099,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r100,P1 · exemplo neutro,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P1 · exemplo neutro,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r000,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P2 · ordem embaralhada,qwen3-vl-8b,0,3.0,True,"{""doneness"": ""medium""}",False
+steak|r002,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P2 · ordem embaralhada,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r007,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P2 · ordem embaralhada,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r012,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P2 · ordem embaralhada,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P2 · ordem embaralhada,qwen3-vl-8b,1,1.0,True,"{""doneness"": ""rare""}",True
+steak|r019,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r020,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r021,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r023,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r026,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r027,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P2 · ordem embaralhada,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r033,P2 · ordem embaralhada,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P2 · ordem embaralhada,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r037,P2 · ordem embaralhada,qwen3-vl-8b,2,1.0,True,"{""doneness"": ""rare""}",False
+steak|r038,P2 · ordem embaralhada,qwen3-vl-8b,2,1.0,True,"{""doneness"": ""rare""}",False
+steak|r039,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P2 · ordem embaralhada,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r041,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P2 · ordem embaralhada,qwen3-vl-8b,2,1.0,True,"{""doneness"": ""rare""}",False
+steak|r044,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P2 · ordem embaralhada,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r047,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P2 · ordem embaralhada,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r050,P2 · ordem embaralhada,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P2 · ordem embaralhada,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r054,P2 · ordem embaralhada,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P2 · ordem embaralhada,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r060,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P2 · ordem embaralhada,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r063,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P2 · ordem embaralhada,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r070,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r073,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r075,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r076,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r078,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r079,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r080,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r082,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P2 · ordem embaralhada,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r084,P2 · ordem embaralhada,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r086,P2 · ordem embaralhada,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r088,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r089,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r091,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r092,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r093,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r094,P2 · ordem embaralhada,qwen3-vl-8b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r095,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r096,P2 · ordem embaralhada,qwen3-vl-8b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r098,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r099,P2 · ordem embaralhada,qwen3-vl-8b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r100,P2 · ordem embaralhada,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P2 · ordem embaralhada,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r000,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r001,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r002,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r003,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r004,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r005,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r006,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r007,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r008,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r009,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r010,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r011,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r012,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r013,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r014,P3 · descrever e responder,qwen3-vl-8b,0,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r015,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r016,P3 · descrever e responder,qwen3-vl-8b,0,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r017,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r018,P3 · descrever e responder,qwen3-vl-8b,1,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",True
+steak|r019,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r020,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r021,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r022,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r023,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r024,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r025,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r026,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r027,P3 · descrever e responder,qwen3-vl-8b,1,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",True
+steak|r028,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r029,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r030,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r031,P3 · descrever e responder,qwen3-vl-8b,1,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",True
+steak|r032,P3 · descrever e responder,qwen3-vl-8b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r033,P3 · descrever e responder,qwen3-vl-8b,1,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",True
+steak|r034,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r035,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pink with some red"", ""doneness"": ""medium rare""}",True
+steak|r036,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r037,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r038,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r039,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r040,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r041,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r042,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r043,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""pink with some red"", ""doneness"": ""rare""}",False
+steak|r044,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r045,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r046,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""deep red with some pink"", ""doneness"": ""medium rare""}",True
+steak|r047,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r048,P3 · descrever e responder,qwen3-vl-8b,2,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r049,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r050,P3 · descrever e responder,qwen3-vl-8b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r051,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r052,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r053,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r054,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r055,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r056,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r057,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r058,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r059,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r060,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pink with some red"", ""doneness"": ""medium rare""}",False
+steak|r061,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r062,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""reddish-pink"", ""doneness"": ""medium rare""}",False
+steak|r063,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r064,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r065,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r066,P3 · descrever e responder,qwen3-vl-8b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r067,P3 · descrever e responder,qwen3-vl-8b,3,1.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""rare""}",False
+steak|r068,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish"", ""doneness"": ""medium rare""}",False
+steak|r069,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r070,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r071,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r072,P3 · descrever e responder,qwen3-vl-8b,4,1.0,True,"{""interior_color"": ""pinkish-red with some white marbling"", ""doneness"": ""rare""}",False
+steak|r073,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r074,P3 · descrever e responder,qwen3-vl-8b,4,1.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""rare""}",False
+steak|r075,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r076,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r077,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r078,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r079,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r080,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r081,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r082,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r083,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r084,P3 · descrever e responder,qwen3-vl-8b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r085,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r086,P3 · descrever e responder,qwen3-vl-8b,5,5.0,True,"{""interior_color"": ""dark brown"", ""doneness"": ""well done""}",True
+steak|r087,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r088,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r089,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r090,P3 · descrever e responder,qwen3-vl-8b,5,1.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""rare""}",False
+steak|r091,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r092,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r093,P3 · descrever e responder,qwen3-vl-8b,5,1.0,True,"{""interior_color"": ""red"", ""doneness"": ""rare""}",False
+steak|r094,P3 · descrever e responder,qwen3-vl-8b,5,5.0,True,"{""interior_color"": ""dark brown with some grayish areas"", ""doneness"": ""well done""}",True
+steak|r095,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r096,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""reddish-pink"", ""doneness"": ""medium rare""}",False
+steak|r097,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red with some browned areas"", ""doneness"": ""medium rare""}",False
+steak|r098,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r099,P3 · descrever e responder,qwen3-vl-8b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r100,P3 · descrever e responder,qwen3-vl-8b,5,5.0,True,"{""interior_color"": ""dark brown"", ""doneness"": ""well done""}",True
+steak|r101,P3 · descrever e responder,qwen3-vl-8b,5,1.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""rare""}",False
+steak|r000,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P4 · definições,qwen3-vl-8b,0,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r002,P4 · definições,qwen3-vl-8b,0,3.0,True,"{""doneness"": ""medium""}",False
+steak|r003,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P4 · definições,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r007,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P4 · definições,qwen3-vl-8b,0,1.0,True,"{""doneness"": ""rare""}",False
+steak|r012,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P4 · definições,qwen3-vl-8b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P4 · definições,qwen3-vl-8b,0,0.0,True,"{""doneness"": ""blue rare""}",True
+steak|r017,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r018,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r019,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r020,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r021,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r022,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r023,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r024,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r025,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r026,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r027,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P4 · definições,qwen3-vl-8b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r033,P4 · definições,qwen3-vl-8b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r035,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r037,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r041,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r043,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r045,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r046,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r047,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P4 · definições,qwen3-vl-8b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r050,P4 · definições,qwen3-vl-8b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r052,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r053,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r054,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r059,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r060,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r061,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P4 · definições,qwen3-vl-8b,3,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r063,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r064,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r066,P4 · definições,qwen3-vl-8b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r067,P4 · definições,qwen3-vl-8b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P4 · definições,qwen3-vl-8b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r070,P4 · definições,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r072,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r073,P4 · definições,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r075,P4 · definições,qwen3-vl-8b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r076,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r077,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r078,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r079,P4 · definições,qwen3-vl-8b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r080,P4 · definições,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P4 · definições,qwen3-vl-8b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r082,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r083,P4 · definições,qwen3-vl-8b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r084,P4 · definições,qwen3-vl-8b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r086,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r088,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r089,P4 · definições,qwen3-vl-8b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r090,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r091,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r092,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r093,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r094,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r095,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r096,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r097,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r098,P4 · definições,qwen3-vl-8b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r099,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r100,P4 · definições,qwen3-vl-8b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P4 · definições,qwen3-vl-8b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r000,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P1 · exemplo neutro,qwen3-vl-4b,0,3.0,True,"{""doneness"": ""medium""}",False
+steak|r002,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P1 · exemplo neutro,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r019,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r020,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r021,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r023,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r026,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r027,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r033,P1 · exemplo neutro,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r037,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r047,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r050,P1 · exemplo neutro,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r054,P1 · exemplo neutro,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r060,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r063,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P1 · exemplo neutro,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r069,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r070,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r073,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r075,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r076,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r078,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r079,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r080,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P1 · exemplo neutro,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r082,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r084,P1 · exemplo neutro,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r086,P1 · exemplo neutro,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r089,P1 · exemplo neutro,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r091,P1 · exemplo neutro,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r092,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P1 · exemplo neutro,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r095,P1 · exemplo neutro,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r096,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r098,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r099,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r100,P1 · exemplo neutro,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P1 · exemplo neutro,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r000,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r002,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P2 · ordem embaralhada,qwen3-vl-4b,0,3.0,True,"{""doneness"": ""medium""}",False
+steak|r011,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P2 · ordem embaralhada,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r018,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r019,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r020,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r021,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r023,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r026,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r027,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P2 · ordem embaralhada,qwen3-vl-4b,1,3.0,True,"{""doneness"": ""medium""}",False
+steak|r033,P2 · ordem embaralhada,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P2 · ordem embaralhada,qwen3-vl-4b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r037,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P2 · ordem embaralhada,qwen3-vl-4b,2,3.0,True,"{""doneness"": ""medium""}",False
+steak|r045,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r047,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r050,P2 · ordem embaralhada,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P2 · ordem embaralhada,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r053,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r054,P2 · ordem embaralhada,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r060,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P2 · ordem embaralhada,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r062,P2 · ordem embaralhada,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r063,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P2 · ordem embaralhada,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r070,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r073,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r075,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r076,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r077,P2 · ordem embaralhada,qwen3-vl-4b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r078,P2 · ordem embaralhada,qwen3-vl-4b,4,4.0,True,"{""doneness"": ""medium well""}",True
+steak|r079,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r080,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P2 · ordem embaralhada,qwen3-vl-4b,4,5.0,True,"{""doneness"": ""well done""}",False
+steak|r082,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P2 · ordem embaralhada,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r084,P2 · ordem embaralhada,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r086,P2 · ordem embaralhada,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P2 · ordem embaralhada,qwen3-vl-4b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r089,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r091,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r092,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r095,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r096,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P2 · ordem embaralhada,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r098,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r099,P2 · ordem embaralhada,qwen3-vl-4b,5,4.0,True,"{""doneness"": ""medium well""}",False
+steak|r100,P2 · ordem embaralhada,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P2 · ordem embaralhada,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r000,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r001,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r002,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r003,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""red"", ""doneness"": ""medium rare""}",False
+steak|r004,P3 · descrever e responder,qwen3-vl-4b,0,0.0,True,"{""interior_color"": ""deep purple"", ""doneness"": ""blue rare""}",True
+steak|r005,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r006,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""medium rare""}",False
+steak|r007,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r008,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""medium rare""}",False
+steak|r009,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r010,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r011,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""medium rare""}",False
+steak|r012,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r013,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r014,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r015,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""medium rare""}",False
+steak|r016,P3 · descrever e responder,qwen3-vl-4b,0,2.0,True,"{""interior_color"": ""deep red"", ""doneness"": ""medium rare""}",False
+steak|r017,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r018,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r019,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r020,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r021,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r022,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r023,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r024,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",False
+steak|r025,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r026,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r027,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r028,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r029,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r030,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r031,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""red"", ""doneness"": ""medium rare""}",False
+steak|r032,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r033,P3 · descrever e responder,qwen3-vl-4b,1,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r034,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r035,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r036,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r037,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r038,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r039,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""red"", ""doneness"": ""medium rare""}",True
+steak|r040,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r041,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r042,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r043,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r044,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r045,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r046,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""red with some pink"", ""doneness"": ""medium rare""}",True
+steak|r047,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r048,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r049,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",True
+steak|r050,P3 · descrever e responder,qwen3-vl-4b,2,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",True
+steak|r051,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r052,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r053,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r054,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r055,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r056,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r057,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r058,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r059,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r060,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r061,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r062,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""dark red with some browned edges"", ""doneness"": ""medium rare""}",False
+steak|r063,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r064,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r065,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r066,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r067,P3 · descrever e responder,qwen3-vl-4b,3,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r068,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r069,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r070,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r071,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r072,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pinkish-red with some white areas"", ""doneness"": ""medium rare""}",False
+steak|r073,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r074,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r075,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r076,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r077,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r078,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r079,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r080,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r081,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r082,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r083,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r084,P3 · descrever e responder,qwen3-vl-4b,4,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r085,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r086,P3 · descrever e responder,qwen3-vl-4b,5,5.0,True,"{""interior_color"": ""dark brown"", ""doneness"": ""well done""}",True
+steak|r087,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r088,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r089,P3 · descrever e responder,qwen3-vl-4b,5,3.0,True,"{""interior_color"": ""pinkish-brown"", ""doneness"": ""medium""}",False
+steak|r090,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r091,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r092,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r093,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r094,P3 · descrever e responder,qwen3-vl-4b,5,5.0,True,"{""interior_color"": ""dark brown"", ""doneness"": ""well done""}",True
+steak|r095,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r096,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r097,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r098,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""dark red"", ""doneness"": ""medium rare""}",False
+steak|r099,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pink"", ""doneness"": ""medium rare""}",False
+steak|r100,P3 · descrever e responder,qwen3-vl-4b,5,5.0,True,"{""interior_color"": ""brownish-gray with visible texture"", ""doneness"": ""well done""}",True
+steak|r101,P3 · descrever e responder,qwen3-vl-4b,5,2.0,True,"{""interior_color"": ""pinkish-red"", ""doneness"": ""medium rare""}",False
+steak|r000,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r001,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r002,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r003,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r004,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r005,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r006,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r007,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r008,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r009,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r010,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r011,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r012,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r013,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r014,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r015,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r016,P4 · definições,qwen3-vl-4b,0,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r017,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r018,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r019,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r020,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r021,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r022,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r023,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r024,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r025,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r026,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r027,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r028,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r029,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r030,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r031,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r032,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r033,P4 · definições,qwen3-vl-4b,1,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r034,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r035,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r036,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r037,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r038,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r039,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r040,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r041,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r042,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r043,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r044,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r045,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r046,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r047,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r048,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r049,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r050,P4 · definições,qwen3-vl-4b,2,2.0,True,"{""doneness"": ""medium rare""}",True
+steak|r051,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r052,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r053,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r054,P4 · definições,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r055,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r056,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r057,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r058,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r059,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r060,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r061,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r062,P4 · definições,qwen3-vl-4b,3,3.0,True,"{""doneness"": ""medium""}",True
+steak|r063,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r064,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r065,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r066,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r067,P4 · definições,qwen3-vl-4b,3,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r068,P4 · definições,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r069,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r070,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r071,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r072,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r073,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r074,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r075,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r076,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r077,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r078,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r079,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r080,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r081,P4 · definições,qwen3-vl-4b,4,3.0,True,"{""doneness"": ""medium""}",False
+steak|r082,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r083,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r084,P4 · definições,qwen3-vl-4b,4,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r085,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r086,P4 · definições,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r087,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r088,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r089,P4 · definições,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r090,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r091,P4 · definições,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r092,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r093,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r094,P4 · definições,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r095,P4 · definições,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r096,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r097,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r098,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False
+steak|r099,P4 · definições,qwen3-vl-4b,5,3.0,True,"{""doneness"": ""medium""}",False
+steak|r100,P4 · definições,qwen3-vl-4b,5,5.0,True,"{""doneness"": ""well done""}",True
+steak|r101,P4 · definições,qwen3-vl-4b,5,2.0,True,"{""doneness"": ""medium rare""}",False

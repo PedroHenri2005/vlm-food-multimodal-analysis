@@ -1,0 +1,11 @@
+model,variant,n,accuracy,accuracy_ci_low,accuracy_ci_high,accuracy_pm1,mae_levels,invalid_rate,frac_medium_rare,n_levels_used,only_variant_correct,only_p0_correct,p_vs_p0
+qwen3-vl-8b,P0 · original,102,0.1961,0.1307,0.2835,0.5392,1.3824,0.0,0.902,4,0,0,1.0
+qwen3-vl-8b,P1 · exemplo neutro,102,0.2157,0.147,0.305,0.6176,1.2255,0.0,0.5882,4,6,4,0.7539
+qwen3-vl-8b,P2 · ordem embaralhada,102,0.1667,0.1067,0.2508,0.598,1.2549,0.0,0.5392,5,4,7,0.5488
+qwen3-vl-8b,P3 · descrever e responder,102,0.1667,0.1067,0.2508,0.598,1.4216,0.0,0.7255,3,5,8,0.5811
+qwen3-vl-8b,P4 · definições,102,0.3039,0.2231,0.399,0.6471,1.0784,0.0,0.3725,6,20,9,0.0614
+qwen3-vl-4b,P0 · original,102,0.1667,0.1067,0.2508,0.5,1.4902,0.0,0.9902,2,0,0,1.0
+qwen3-vl-4b,P1 · exemplo neutro,102,0.1961,0.1307,0.2835,0.5294,1.3922,0.0,0.9118,3,3,0,0.25
+qwen3-vl-4b,P2 · ordem embaralhada,102,0.2255,0.1552,0.3157,0.5588,1.2843,0.0,0.6667,4,8,2,0.1094
+qwen3-vl-4b,P3 · descrever e responder,102,0.2059,0.1388,0.2943,0.5392,1.3824,0.0,0.951,4,4,0,0.125
+qwen3-vl-4b,P4 · definições,102,0.2157,0.147,0.305,0.549,1.3333,0.0,0.8922,3,5,0,0.0625

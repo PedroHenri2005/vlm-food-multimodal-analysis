@@ -186,7 +186,9 @@ benchmark, a comparação entre os modelos e a análise de custo.
 % ======================================================================================================================
 \section{Resultados e discussão}
 \label{sec:resultados}
-\textit{[Etapa 3: resultados por eixo e discussão de viabilidade.]}
+A Tabela~\ref{tab:benchmark} e a Figura~\ref{fig:benchmark} resumem os resultados das nove tarefas. Em todas elas,
+100\% das respostas dos dois modelos vieram em JSON válido; os erros são, portanto, de conteúdo, e não de formato.
+As subseções seguintes apresentam cada eixo e, ao final, discutem a pergunta de viabilidade.
 
 \input{tabelas/benchmark.tex}
 
@@ -198,7 +200,150 @@ benchmark, a comparação entre os modelos e a análise de custo.
   \label{fig:benchmark}
 \end{figure}
 
+\subsection{Reconhecimento de comida}
+\label{sec:res-reconhecimento}
+Com a lista das 101 classes no prompt, o Qwen3-VL-8B acertou o prato em \accRecOito{} das imagens \ciRecOito{} e o
+4B em \accRecQuatro{} \ciRecQuatro{}; no top-3, os acertos foram \extraRecOito{} e \extraRecQuatro{}. Um palpite
+aleatório acertaria cerca de 1\%. Os erros são, em boa parte, entre pratos parecidos (por exemplo, \emph{prime rib}
+classificado como \emph{steak} e \emph{ramen} como \emph{pho}), e de metade a dois terços deles (4 de 8 no 8B e 4
+de 6 no 4B) tinham a classe certa entre as três respostas. Reconhecer o prato inteiro é, assim, a tarefa ``fácil'' dos VLMs, em linha com
+\textcite{romerotapiador2025vlm}, em que os melhores modelos passaram de 90\% de acerto em imagens com um único
+alimento.
+
+\subsection{Itens faltantes}
+\label{sec:res-itens}
+Com a caixa da referência como prompt, o SAM atingiu mIoU de \miouBrz{} no Brazilian Food Images e de \miouFs{} no
+FoodSeg103, um limite superior da segmentação. Na detecção do item removido, os modelos \textbf{perceberam a
+ausência} na maior parte das fotos editadas: o recall foi de \recallRangeBrz{} no Brazilian Food Images e de
+\recallRangeFs{} no FoodSeg103, sem diferença relevante entre \emph{pixel zeroing} e \emph{inpainting}. O ponto
+fraco está nas fotos \textbf{originais}: os modelos disseram que o item estava presente em só \origRangeBrz{} delas
+(Brazilian) e \origRangeFs{} (FoodSeg103). Por isso, a precisão ficou entre \precRangeFs{} e \precRangeBrz{}, e a
+fração de pares totalmente corretos (original e editada certas) caiu para \pairsRangeBrz{} e \pairsRangeFs{}. Os
+alarmes falsos se concentram em itens difíceis de reconhecer pelo nome (\emph{cassava} e \emph{breaded steak}; no
+FoodSeg103, rótulos pouco naturais como \emph{chicken duck}), e não nos itens de pior segmentação. As galerias
+mostram ainda armadilhas das duas edições: uma região zerada pode parecer comida (um pote de molho escuro), e o
+\emph{inpainting} às vezes desenha de volta um item parecido com o removido.
+
+\subsection{Imagens geradas por IA}
+\label{sec:res-ia}
+Nos arquivos brutos, regras triviais acertam tudo sem olhar a imagem: ``não JPEG $\Rightarrow$ gerada'' acertou
+\rawFormatFood{} no Food-101 $\times$ SDXL e \rawFormatAigen{} no AiGen-FoodReview, e ``sem EXIF $\Rightarrow$
+gerada'' acertou \rawExifFood{} no Food-101. Depois da normalização, as mesmas regras caem para \normFormatFood{},
+o acaso (Figura~\ref{fig:ia}). Com o conteúdo da imagem, o baseline de frequência treinado acertou \freqFood{}
+(Food-101 $\times$ SDXL) e \freqAigen{} (AiGen), mas só \freqCross{} \ciFreqCross{} quando treinado num gerador e
+testado no outro.
+
+Os VLMs reconheceram bem as imagens do SDXL (\accSdxlOito{} no 8B e \accSdxlQuatro{} no 4B), mas ficaram perto do
+acaso nas do DALL-E 2 (\accAigenOito{} e \accAigenQuatro{}). O motivo é um viés forte para a resposta ``real'': no
+AiGen, o 8B disse ``gerada por IA'' em só \aiRateAigenOito{} das imagens (recall de \aiRecallAigenOito{}) e o 4B, em
+\aiRateAigenQuatro{} (recall de \aiRecallAigenQuatro{}). As poucas imagens do DALL-E 2 detectadas são, em geral,
+as que têm texto embaralhado; fotos geradas de comida, realistas, passaram como reais. No SDXL, há um confundidor
+de estilo: as fotos do Food-101 são amadoras e as do SDXL têm aparência de fotografia profissional, e o VLM pode ter
+reconhecido o estilo, e não sinais de geração.
+
+Para saber se esse viés vem do modelo ou da formulação do prompt, repetimos a avaliação do AiGen-FoodReview com três
+variações: a ordem das opções invertida, um pedido para procurar sinais de geração (texto embaralhado, texturas pouco
+naturais, iluminação ou objetos inconsistentes) antes de responder e a informação de que metade das imagens do
+conjunto é gerada. Nenhuma variação reduziu o viés (Figura~\ref{fig:sensibilidade}). No 8B, a acurácia ficou entre
+\sensAigenAccRangeOito{} e a taxa de respostas ``gerada'' entre \sensAigenRateRangeOito{}; no 4B, inverter a ordem e
+pedir a busca por sinais pioraram o resultado (\sensAigenAccQuatroVB{} e \sensAigenAccQuatroVC{}, contra
+\sensAigenAccQuatroVA{} no prompt original; p = \sensAigenPQuatroVB{} e \sensAigenPQuatroVC{}). Com
+\sensAigenNComp{} comparações, a correção de Bonferroni não mantém nenhuma dessas diferenças, mas a direção é a mesma
+em todas: o viés para ``real'' é do modelo, e não da pergunta.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{04_comparison}
+  \caption{Imagens geradas por IA: acurácia de cada método nos dois datasets. Cinza-claro: regras de metadados nos
+  arquivos brutos e normalizados; cinza-escuro: baseline de frequência treinado; laranja: os VLMs (zero-shot). A
+  linha vermelha marca o acaso.}
+  \label{fig:ia}
+\end{figure}
+
+\subsection{Cozimento e qualidade}
+\label{sec:res-cozimento}
+No ponto da carne, os VLMs não leram o ponto: o 8B respondeu \emph{medium rare} em \mediumRareOito{} dos
+\nSteakPredOito{} recortes e o 4B, em \mediumRareQuatro{} (Figura~\ref{fig:confusao}). A acurácia exata ficou no
+nível do acaso (\accSteakOito{} e \accSteakQuatro{}, contra \chanceSteak{}), e o erro tem direção: em média, os
+modelos disseram que a carne estava mais crua do que estava (\signedSteakOito{} e \signedSteakQuatro{} nível). O
+baseline de cor treinado foi melhor, com \baseSteak{} de acerto exato, \pmSteakBase{} aceitando o ponto vizinho e
+erro médio de \maeSteakBase{} nível, sem tendência para um lado.
+
+Ao reler o prompt original do ponto da carne, notamos que o exemplo de formato da resposta já trazia o valor
+\emph{medium rare}, o que pode ancorar o modelo nessa resposta. A análise de sensibilidade testou quatro variações,
+todas com um exemplo neutro: só o exemplo neutro, as opções em ordem aleatória, uma descrição da cor do interior
+antes da resposta e a definição de cada ponto pela cor. A ancoragem existe: no 8B, só trocar o exemplo reduziu a
+fração de respostas \emph{medium rare} de \sensSteakMrOitoVA{} para \sensSteakMrOitoVB{}. Mas a acurácia quase não
+mudou. O melhor caso foi o 8B com as definições, \sensSteakAccOitoVE{} \sensSteakCiOitoVE{}, usando os
+\sensSteakLevelsOitoVE{} pontos, sem diferença significativa em relação ao prompt original (p = \sensSteakPOitoVE{}) e
+ainda abaixo do baseline de cor treinado (\baseSteak{}). O 4B continuou concentrado em \emph{medium rare} em todas as
+variações (\sensSteakMrRangeQuatro{} das respostas), com acurácia de \sensSteakAccRangeQuatro{}. Nenhuma das
+\sensSteakNComp{} comparações com o prompt original deu p $<$ 0,05 (Figura~\ref{fig:sensibilidade}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{06_prompt_sensitivity}
+  \caption{Sensibilidade ao prompt nas duas tarefas em que os VLMs falharam: acurácia de cada variação (P0 é o
+  prompt original), com os intervalos de Wilson de 95\% e o acaso (linha tracejada). Fonte:
+  \texttt{figures/06\_prompt\_sensitivity.png}.}
+  \label{fig:sensibilidade}
+\end{figure}
+
+Nas frutas, o resultado se inverte: o 8B acertou \accFrutasOito{} (recall de \fruitRecallOito{} e precisão de
+\fruitPrecOito{}) e o 4B, \accFrutasQuatro{}, ambos acima do baseline de cor treinado (\baseFrutas{}). Os VLMs quase
+não acusaram uma fruta fresca de estragada (\fruitFpOito{} e \fruitFpQuatro{} alarmes falsos em 48 frutas frescas);
+os erros foram frutas estragadas com defeitos discretos chamadas de frescas.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{05_steak_confusion}
+  \caption{Ponto da carne: matrizes de confusão do baseline de cor e dos dois VLMs (linhas: verdade, do mais cru ao
+  mais passado). Os VLMs concentram quase todas as respostas na coluna \emph{medium rare}.}
+  \label{fig:confusao}
+\end{figure}
+
+\subsection{Comparação entre os modelos e custo}
+\label{sec:res-custo}
+Em 7 das 9 tarefas, a diferença entre o 8B e o 4B não foi significativa pelo teste de McNemar. As duas diferenças
+significativas estão no eixo de imagens de IA (p = \pSdxl{} e \pAigen{}) e são a favor do 4B; com 9 comparações, a
+correção de Bonferroni (limiar de 0,05/9 $\approx$ 0,006) não manteria nenhuma das duas, mas elas estão no mesmo
+eixo e na mesma direção. Em nenhuma tarefa o 8B foi significativamente melhor.
+
+No custo (Tabela~\ref{tab:custo}), o 4B ocupa metade da memória de GPU (\pesosQuatro{}~GB contra \pesosOito{}~GB de
+pesos), o que permite rodá-lo em GPUs de 16~GB, nas quais o 8B não cabe. O tempo por imagem depende da GPU: na A100,
+os dois levaram praticamente o mesmo tempo (razões 4B/8B de \razaoNBB{} e \razaoNBD{}); na L4, o 4B foi mais rápido
+(razões de \razaoNBC{} e \razaoNBE{}). Como ordem de grandeza, a MobileNetV2 de \textcite{rokhva2024mobilenet}
+classifica cerca de 291 imagens por segundo numa T4, em lote e numa tarefa mais simples, enquanto os VLMs avaliaram
+de 1 a 3 imagens por segundo, uma por vez: um classificador especializado é duas ordens de grandeza mais barato, mas
+só faz a tarefa para a qual foi treinado.
+
 \input{tabelas/custo.tex}
+
+\subsection{Discussão: os VLMs são viáveis?}
+\label{sec:discussao}
+O padrão dos resultados é claro. Sem nenhum treino, os VLMs vão bem quando a resposta está \textbf{visível e tem
+nome}: o prato, um item que sumiu do prato, manchas ou mofo numa fruta. São coisas que um modelo treinado com
+imagens e textos da internet aprendeu a descrever. Eles falham em dois tipos de tarefa: \textbf{gradações finas}
+sem referência, como o ponto da carne, e a \textbf{detecção de imagens geradas por IA}, em que o modelo não tem uma
+noção geral de ``imagem sintética'' e depende do gerador e do estilo.
+
+A análise de sensibilidade ao prompt reforça essa leitura. Nas duas tarefas, as variações mudaram a \emph{forma} das
+respostas, mas não o \emph{desempenho}: nenhuma das \sensSteakNComp{} + \sensAigenNComp{} comparações com o prompt
+original sobrevive à correção de Bonferroni, e nenhuma levou o VLM acima do baseline treinado. As falhas, portanto,
+são do modelo, e não da formulação da pergunta. A análise também deixa uma lição de método: um exemplo de formato com
+um valor preenchido pode ancorar as respostas, e prompts de avaliação devem usar exemplos neutros. Por isso, os
+resultados oficiais do benchmark continuam sendo os do prompt original, fixado antes de ver os resultados; escolher o
+melhor prompt nas mesmas imagens de teste daria um número otimista.
+
+Os baselines clássicos complementam essa leitura. Um modelo simples, treinado com rótulos do próprio dataset, ganha
+do VLM justamente onde ele falha (o ponto da carne e as imagens do DALL-E 2), empata nas imagens do SDXL e perde nas
+frutas. Isso sugere usar o VLM como um componente, e não como substituto de modelos especializados, como no
+framework de \textcite{goz2026hybrid}, em que um classificador treinado decide quando tem confiança e um VLM entra
+nos casos incertos. No eixo de itens faltantes, a alternativa supervisionada clássica seria um detector de objetos
+como o YOLO \parencite{redmon2016yolo}, que exige anotar cada item do cardápio; o VLM dispensa esse treino, mas paga
+com alarmes falsos numa parte relevante das fotos corretas (Seção~\ref{sec:res-itens}). Por fim, a facilidade com que o VLM reconheceu as imagens
+do SDXL não deve ser lida como robustez: modelos de difusão já geram imagens de comida realistas o bastante para
+treinar classificadores \parencite{koh2025synthetic}, e o desempenho caiu para perto do acaso com outro gerador.
 
 % ======================================================================================================================
 \section{Conclusão}

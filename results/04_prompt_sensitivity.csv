@@ -1,0 +1,9 @@
+model,variant,n,accuracy,accuracy_ci_low,accuracy_ci_high,recall,precision,pred_ai_rate,invalid_rate,only_variant_correct,only_p0_correct,p_vs_p0
+qwen3-vl-8b,P0 · original,200,0.525,0.456,0.5931,0.05,1.0,0.025,0.0,0,0,1.0
+qwen3-vl-8b,P1 · ordem invertida,200,0.51,0.4412,0.5784,0.02,1.0,0.01,0.0,0,3,0.25
+qwen3-vl-8b,P2 · procurar sinais,200,0.545,0.4758,0.6125,0.09,1.0,0.045,0.0,4,0,0.125
+qwen3-vl-8b,P3 · proporção informada,200,0.525,0.456,0.5931,0.05,1.0,0.025,0.0,0,0,1.0
+qwen3-vl-4b,P0 · original,200,0.58,0.5107,0.6463,0.2,0.8333,0.12,0.0,0,0,1.0
+qwen3-vl-4b,P1 · ordem invertida,200,0.535,0.4659,0.6028,0.07,1.0,0.035,0.0,4,13,0.049
+qwen3-vl-4b,P2 · procurar sinais,200,0.53,0.4609,0.598,0.07,0.875,0.04,0.0,3,13,0.0213
+qwen3-vl-4b,P3 · proporção informada,200,0.56,0.4907,0.627,0.13,0.9286,0.07,0.0,4,8,0.3877
