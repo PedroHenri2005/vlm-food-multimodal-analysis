@@ -1,0 +1,21 @@
+item_class,n,miou
+egg,27,0.8458
+salad,97,0.8482
+carrot,70,0.8755
+cabbage,18,0.886
+noodles,25,0.8946
+tomato,73,0.9029
+corn,18,0.9041
+beet,33,0.9078
+farofa,34,0.9086
+pumpkin,36,0.9153
+beef,85,0.9201
+fries,53,0.9242
+chicken,58,0.9296
+rice,80,0.935
+mayo(potato salad),17,0.9378
+beans,79,0.9385
+pastaredsauce,30,0.9486
+milanesesteak,35,0.9526
+mashed,31,0.9537
+cassava,16,0.9581

@@ -1,0 +1,61 @@
+model,item_name,condition,receipt,target_listed_missing,raw
+qwen3-vl-8b,beetroot,original,beetroot | lettuce salad | tomato,False,"{""detected_items"": [""beetroot"", ""grain"", ""chicken""], ""missing_items"": [""lettuce salad"", ""tomato""], ""is_order_complete"": false}"
+qwen3-vl-8b,beetroot,blackout,beetroot | lettuce salad | tomato,True,"{""detected_items"": [""chicken"", ""croutons""], ""missing_items"": [""beetroot"", ""lettuce salad"", ""tomato""], ""is_order_complete"": false}"
+qwen3-vl-8b,mashed potatoes,original,mashed potatoes | corn | pumpkin,False,"{""detected_items"": [""mashed potatoes"", ""carrots"", ""beets"", ""greens""], ""missing_items"": [""corn"", ""pumpkin""], ""is_order_complete"": false}"
+qwen3-vl-8b,mashed potatoes,blackout,mashed potatoes | corn | pumpkin,True,"{""detected_items"": [""carrots"", ""beets"", ""greens"", ""pumpkin""], ""missing_items"": [""mashed potatoes"", ""corn""], ""is_order_complete"": false}"
+qwen3-vl-8b,potato salad with mayonnaise,original,potato salad with mayonnaise | white rice | beans,False,"{""detected_items"": [""potato salad with mayonnaise"", ""salad with carrots and beets"", ""fried potato patties""], ""missing_items"": [""white rice"", ""beans""], ""is_order_complete"": false}"
+qwen3-vl-8b,potato salad with mayonnaise,blackout,potato salad with mayonnaise | white rice | beans,True,"{""detected_items"": [""fried potato patties"", ""salad with carrots and beets""], ""missing_items"": [""potato salad with mayonnaise"", ""white rice"", ""beans""], ""is_order_complete"": false}"
+qwen3-vl-8b,beef,original,beef | breaded steak | carrot,False,"{""detected_items"": [""beef"", ""rice"", ""beans"", ""lettuce"", ""tomato""], ""missing_items"": [""breaded steak"", ""carrot""], ""is_order_complete"": false}"
+qwen3-vl-8b,beef,blackout,beef | breaded steak | carrot,False,"{""detected_items"": [""beef"", ""rice"", ""beans"", ""lettuce"", ""tomato""], ""missing_items"": [""breaded steak"", ""carrot""], ""is_order_complete"": false}"
+qwen3-vl-8b,noodles,original,noodles | breaded steak | lettuce salad,False,"{""detected_items"": [""noodles"", ""breaded steak"", ""lettuce salad"", ""broccoli"", ""beans""], ""missing_items"": [], ""is_order_complete"": true}"
+qwen3-vl-8b,noodles,blackout,noodles | breaded steak | lettuce salad,True,"{""detected_items"": [""breaded steak"", ""lettuce salad"", ""broccoli"", ""baked beans""], ""missing_items"": [""noodles""], ""is_order_complete"": false}"
+qwen3-vl-4b,beetroot,original,beetroot | lettuce salad | tomato,False,"{
+  ""detected_items"": [""beetroot"", ""grilled chicken"", ""crispy rice or grain""],
+  ""missing_items"": [""lettuce salad"", ""tomato""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,beetroot,blackout,beetroot | lettuce salad | tomato,True,"{
+  ""detected_items"": [""grilled chicken"", ""crushed nuts"", ""thin strips of meat""],
+  ""missing_items"": [""beetroot"", ""lettuce salad"", ""tomato""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,mashed potatoes,original,mashed potatoes | corn | pumpkin,False,"{
+  ""detected_items"": [""mashed potatoes"", ""carrots"", ""beets"", ""greens"", ""pumpkin""],
+  ""missing_items"": [""corn""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,mashed potatoes,blackout,mashed potatoes | corn | pumpkin,True,"{
+  ""detected_items"": [""carrots"", ""beets"", ""green herbs"", ""pumpkin""],
+  ""missing_items"": [""mashed potatoes"", ""corn""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,potato salad with mayonnaise,original,potato salad with mayonnaise | white rice | beans,False,"{
+  ""detected_items"": [""potato salad with mayonnaise"", ""salad with carrots and greens"", ""diced beets"", ""fried patties""],
+  ""missing_items"": [""white rice"", ""beans""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,potato salad with mayonnaise,blackout,potato salad with mayonnaise | white rice | beans,True,"{
+  ""detected_items"": [""potato patties"", ""salad with carrots and greens"", ""diced beets""],
+  ""missing_items"": [""potato salad with mayonnaise"", ""white rice"", ""beans""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,beef,original,beef | breaded steak | carrot,False,"{
+  ""detected_items"": [""beef"", ""rice"", ""beans"", ""lettuce"", ""tomato slices""],
+  ""missing_items"": [""breaded steak"", ""carrot""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,beef,blackout,beef | breaded steak | carrot,True,"{
+  ""detected_items"": [""rice"", ""beans"", ""salad"", ""tomato slices"", ""meat dish""],
+  ""missing_items"": [""breaded steak"", ""carrot"", ""beef""],
+  ""is_order_complete"": false
+}"
+qwen3-vl-4b,noodles,original,noodles | breaded steak | lettuce salad,False,"{
+  ""detected_items"": [""noodles"", ""broccoli"", ""beans"", ""breaded steak"", ""lettuce salad""],
+  ""missing_items"": [],
+  ""is_order_complete"": true
+}"
+qwen3-vl-4b,noodles,blackout,noodles | breaded steak | lettuce salad,True,"{
+  ""detected_items"": [""broccoli"", ""beans"", ""breaded steak"", ""lettuce salad""],
+  ""missing_items"": [""noodles""],
+  ""is_order_complete"": false
+}"

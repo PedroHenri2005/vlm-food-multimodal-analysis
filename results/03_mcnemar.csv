@@ -1,0 +1,7 @@
+model_a,model_b,dataset,condition,n,a_only,b_only,p_value
+qwen3-vl-8b,qwen3-vl-4b,brazilian,blackout,91,1,2,1.0
+qwen3-vl-8b,qwen3-vl-4b,brazilian,inpaint,91,0,4,0.125
+qwen3-vl-8b,qwen3-vl-4b,brazilian,original,91,6,7,1.0
+qwen3-vl-8b,qwen3-vl-4b,foodseg103,blackout,71,4,4,1.0
+qwen3-vl-8b,qwen3-vl-4b,foodseg103,inpaint,71,1,1,1.0
+qwen3-vl-8b,qwen3-vl-4b,foodseg103,original,71,4,4,1.0
