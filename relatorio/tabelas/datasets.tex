@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Datasets públicos usados. O número de imagens é o do dataset completo (no Brazilian Food Images, pares imagem--máscara; no AiGen-FoodReview, pares avaliação--imagem); as avaliações usam amostras de cerca de 100 a 200 imagens. Fonte: \texttt{results/eda\_inventory.csv}.}
+\label{tab:datasets}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm} r r >{\raggedright\arraybackslash}X l}
+\toprule
+\textbf{Dataset} & \textbf{Imagens} & \textbf{Classes} & \textbf{Uso no projeto} & \textbf{Licença} \\
+\midrule
+Food-101 \parencite{bossard2014food101} & 101.000 & 101 & reconhecimento (02); imagens reais (04) & uso científico \\
+Brazilian Food Images \parencite{decarvalho2023brazilian} & 915 & 20 & itens faltantes (03) & CC BY 4.0 \\
+FoodSeg103 \parencite{wu2021foodseg} & 7.118 & 103 & itens faltantes, generalização (03) & Apache-2.0 \\
+AiGen-FoodReview \parencite{gambetti2024aigen} & 20.144 & 2 & imagens de IA, generalização (04) & MIT \\
+steak\_doneness \parencite{steakdoneness2024} & 1.234 & 6 & ponto da carne (05) & CC BY 4.0 \\
+Fresh and Rotten Fruits \parencite{sultana2022fruits} & 3.200 & 16 & frescor, generalização (05) & CC BY 4.0 \\
+\bottomrule
+\end{tabularx}
+\end{table}

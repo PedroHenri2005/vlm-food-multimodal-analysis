@@ -14,8 +14,10 @@ Só usa a biblioteca padrão do Python. Os intervalos de Wilson são recalculado
 k (acertos) e n, para não arredondar duas vezes os valores já arredondados dos CSVs.
 """
 import csv
+import os
 import re
 import shutil
+import subprocess
 from decimal import ROUND_HALF_UP, Decimal
 from math import sqrt
 from pathlib import Path
@@ -88,7 +90,9 @@ def md_to_tex(s):
     out = []
     for p in parts:
         if p.startswith("`") and p.endswith("`"):
-            out.append(r"\texttt{" + tex(p[1:-1]) + "}")
+            # permite quebrar a linha depois de "/" e "_" (nomes de arquivo longos em colunas estreitas)
+            code_txt = tex(p[1:-1]).replace("/", r"/\allowbreak{}").replace(r"\_", r"\_\allowbreak{}")
+            out.append(r"\texttt{" + code_txt + "}")
         elif p.startswith("**") and p.endswith("**"):
             out.append(r"\textbf{" + tex(p[2:-2]) + "}")
         else:
@@ -202,6 +206,52 @@ def build_cost(macros):
     (OUT_TAB / "custo.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+DATASET_INFO = {  # dataset no eda_inventory.csv -> (uso no projeto, licença, chave bibtex)
+    "Food-101": ("reconhecimento (02); imagens reais (04)", "uso científico", "bossard2014food101"),
+    "Brazilian Food Images": ("itens faltantes (03)", "CC BY 4.0", "decarvalho2023brazilian"),
+    "FoodSeg103": ("itens faltantes, generalização (03)", "Apache-2.0", "wu2021foodseg"),
+    "AiGen-FoodReview": ("imagens de IA, generalização (04)", "MIT", "gambetti2024aigen"),
+    "steak_doneness": ("ponto da carne (05)", "CC BY 4.0", "steakdoneness2024"),
+    "Fresh and Rotten Fruits": ("frescor, generalização (05)", "CC BY 4.0", "sultana2022fruits"),
+}
+
+
+def thousands(x):
+    return f"{int(float(x)):,}".replace(",", ".")
+
+
+def build_datasets(macros):
+    rows = read_csv("eda_inventory.csv")
+    body = []
+    for r in rows:
+        use, lic, key = DATASET_INFO[r["dataset"]]
+        body.append(rf"{tex(r['dataset'])} \parencite{{{key}}} & {thousands(r['n_imagens'])} & {r['n_classes']} & "
+                    rf"{tex(use)} & {tex(lic)} \\")
+        macros["nimg" + re.sub(r"[^A-Za-z]", "", r["dataset"])] = thousands(r["n_imagens"])
+    lines = [r"\begin{table}[htbp]", r"\centering\footnotesize",
+             r"\caption{Datasets públicos usados. O número de imagens é o do dataset completo (no Brazilian Food "
+             r"Images, pares imagem--máscara; no AiGen-FoodReview, pares avaliação--imagem); as avaliações usam "
+             r"amostras de cerca de 100 a 200 imagens. Fonte: \texttt{results/eda\_inventory.csv}.}",
+             r"\label{tab:datasets}",
+             r"\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm} r r >{\raggedright\arraybackslash}X l}",
+             r"\toprule", r"\textbf{Dataset} & \textbf{Imagens} & \textbf{Classes} & \textbf{Uso no projeto} & "
+             r"\textbf{Licença} \\", r"\midrule", *body, r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
+    (OUT_TAB / "datasets.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def build_segmentation_macros(macros):
+    iou = read_csv("03_sam_iou.csv")
+    for ds, key in (("brazilian", "Brz"), ("foodseg103", "Fs")):
+        vals = [float(r["iou"]) for r in iou if r["dataset"] == ds]
+        macros[f"miou{key}"] = num(sum(vals) / len(vals), 3)
+        macros[f"nSam{key}"] = str(len(vals))
+    smp = read_csv("03_samples.csv")
+    for ds, key in (("brazilian", "Brz"), ("foodseg103", "Fs")):
+        g = [r for r in smp if r["dataset"] == ds]
+        inc = sum(r["included"] == "True" for r in g)
+        macros[f"amostra{key}"], macros[f"incluidos{key}"], macros[f"excluidos{key}"] = str(len(g)), str(inc), str(len(g) - inc)
+
+
 def main():
     OUT_TAB.mkdir(exist_ok=True)
     OUT_FIG.mkdir(exist_ok=True)
@@ -210,14 +260,47 @@ def main():
     macros["horasTotal"] = str(total)
     build_benchmark(macros)
     build_cost(macros)
+    build_datasets(macros)
+    build_segmentation_macros(macros)
     lines = ["% Gerado por gerar_tabelas.py a partir de results/ e docs/cronograma.md. Não editar à mão."]
     for k, v in sorted(macros.items()):
         assert re.fullmatch(r"[A-Za-z]+", k), k
         lines.append(rf"\newcommand{{\{k}}}{{{v}}}")
     (OUT_TAB / "numeros.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for old in OUT_FIG.glob("*"):
+        old.unlink()
     for f in FIGURES_USED:
         shutil.copy2(FIGS / f, OUT_FIG / f)
-    print(f"histórico: {total} h | macros: {len(macros)} | figuras copiadas: {len(FIGURES_USED)}")
+    converted = convert_to_jpeg()
+    print(f"histórico: {total} h | macros: {len(macros)} | figuras copiadas: {len(FIGURES_USED)} "
+          f"(convertidas para JPEG: {converted})")
+
+
+def convert_to_jpeg(max_width=1800, quality=88):
+    """No Windows, converte as cópias PNG para JPEG (fundo branco, sem transparência), o que reduz muito o tempo de
+    compilação no Overleaf. Usa o System.Drawing do PowerShell; se falhar, mantém os PNGs (o LaTeX aceita os dois)."""
+    if os.name != "nt":
+        return 0
+    ps = (
+        "Add-Type -AssemblyName System.Drawing;"
+        "$codec = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' };"
+        "$p = New-Object System.Drawing.Imaging.EncoderParameters 1;"
+        f"$p.Param[0] = New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.Imaging.Encoder]::Quality), {quality}L;"
+        f"Get-ChildItem -LiteralPath '{OUT_FIG}' -Filter *.png | ForEach-Object {{"
+        "  $img = [System.Drawing.Image]::FromFile($_.FullName);"
+        f"  $w = [Math]::Min({max_width}, $img.Width); $h = [int]($img.Height * $w / $img.Width);"
+        "  $bmp = New-Object System.Drawing.Bitmap $w, $h; $g = [System.Drawing.Graphics]::FromImage($bmp);"
+        "  $g.Clear([System.Drawing.Color]::White); $g.InterpolationMode = 'HighQualityBicubic';"
+        "  $g.DrawImage($img, 0, 0, $w, $h);"
+        "  $bmp.Save([System.IO.Path]::ChangeExtension($_.FullName, '.jpg'), $codec, $p);"
+        "  $g.Dispose(); $bmp.Dispose(); $img.Dispose(); Remove-Item -LiteralPath $_.FullName }"
+    )
+    try:
+        subprocess.run(["powershell", "-NoProfile", "-Command", ps], check=True, capture_output=True, timeout=300)
+    except Exception as exc:  # sem conversão, os PNGs continuam válidos
+        print(f"conversão para JPEG não executada ({type(exc).__name__}); mantidos os PNGs")
+        return 0
+    return len(list(OUT_FIG.glob("*.jpg")))
 
 
 if __name__ == "__main__":

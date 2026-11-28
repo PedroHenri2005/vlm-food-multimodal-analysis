@@ -5,8 +5,9 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[brazil]{babel}
+\usepackage[brazilian]{babel}
 \usepackage{lmodern}
+\usepackage{amsmath}
 \usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{graphicx}
 \usepackage{booktabs}
@@ -48,9 +49,139 @@
 % ======================================================================================================================
 \section{Materiais e métodos}
 \label{sec:metodos}
-\textit{[Etapa 2: datasets e licenças; modelos; protocolo de avaliação (amostragem, sementes, decodificação gulosa,
-saída em JSON validada); métricas (acurácia, precisão, recall, F1, matriz de confusão, Wilson, McNemar); desenho de
-cada eixo; baselines; ferramentas e ambiente de execução.]}
+O trabalho foi organizado em seis \emph{notebooks} Jupyter, todos no repositório do projeto: uma análise
+exploratória dos dados (01), um eixo por notebook (02 a 05) e a consolidação dos resultados (06). Esta seção
+descreve os dados, os modelos, o protocolo de avaliação comum e o desenho experimental de cada eixo.
+
+\subsection{Datasets}
+\label{sec:datasets}
+Todos os dados são públicos (Tabela~\ref{tab:datasets}) e são baixados pelos próprios notebooks; nenhum dado é
+versionado no repositório. Antes de qualquer modelo, o notebook 01 mediu, para cada dataset, o número de imagens e de
+classes, a resolução, o formato dos arquivos, a presença de metadados EXIF, a distribuição de cor no espaço HSV e a
+fração da imagem ocupada pelos itens anotados. Três medidas dessa análise orientaram decisões de método: (i) nos
+arquivos brutos do AiGen-FoodReview, o formato e os metadados separam por completo as imagens autênticas das geradas,
+o que exigiu normalizar as imagens no eixo de imagens de IA; (ii) no steak\_doneness, parte das fotos tem regiões
+com pontos de cozimento diferentes, o que levou a avaliar cada região recortada, e não a foto inteira; (iii) no
+FoodSeg103, uma parte relevante dos itens ocupa menos de 5\% da imagem, o que levou a remover sempre o maior item no
+eixo de itens faltantes.
+
+\input{tabelas/datasets.tex}
+
+\subsection{Modelos}
+\label{sec:modelos}
+Os VLMs avaliados são o \textbf{Qwen3-VL-8B-Instruct} e o \textbf{Qwen3-VL-4B-Instruct} \parencite{qwen2025qwen3vl},
+modelos abertos (licença Apache-2.0) que seguem a arquitetura usual de VLMs: um codificador visual, uma projeção
+para o espaço de tokens e um modelo de linguagem \parencite{radford2021clip,liu2023llava}. Os dois foram usados
+\textbf{sem nenhum treino ou ajuste} (\emph{zero-shot}), carregados em precisão bf16 (os pesos ocupam
+\pesosOito{}~GB e \pesosQuatro{}~GB de memória de GPU). Três modelos auxiliares entram nos eixos de itens faltantes
+e de imagens de IA: o Segment Anything Model, ViT-H \parencite{kirillov2023sam}, para segmentar os itens; o Stable
+Diffusion Inpainting \parencite{rombach2022ldm}, para preencher a região de um item removido; e o Stable Diffusion
+XL \parencite{podell2023sdxl}, para gerar as imagens sintéticas de comida.
+
+\subsection{Protocolo de avaliação}
+\label{sec:protocolo}
+O mesmo protocolo foi aplicado em todos os eixos, com as mesmas funções copiadas em cada notebook e testadas com
+valores conhecidos antes do uso.
+
+\paragraph{Chamada ao VLM.} Cada imagem é enviada numa chamada independente, com o lado maior reduzido a no máximo
+768~px. A geração é gulosa (\emph{greedy}, equivalente à temperatura 0), o que torna a resposta determinística. O
+prompt pede uma resposta num formato JSON fixo; a resposta é validada (chave esperada e valor dentro das opções
+permitidas) e, se for inválida, conta como erro. A primeira chamada de cada modelo serve de aquecimento e não entra
+na medição de tempo.
+
+\paragraph{Amostragem.} As amostras são sorteadas com semente fixa (42 no notebook 01; 100 nos demais), de forma
+estratificada por classe quando o dataset tem classes, e salvas em arquivo, para que os dois modelos vejam
+exatamente as mesmas imagens. Cada avaliação usa de 96 a 200 imagens.
+
+\paragraph{Métricas.} Usamos acurácia; em tarefas binárias, também precisão, recall, F1 e matriz de confusão; em
+tarefas com várias classes, F1 macro. Toda proporção recebe um intervalo de confiança de Wilson de 95\%
+\parencite{wilson1927}:
+\begin{equation}
+  \frac{\hat{p} + \frac{z^2}{2n} \pm z\sqrt{\frac{\hat{p}(1-\hat{p})}{n} + \frac{z^2}{4n^2}}}{1 + \frac{z^2}{n}},
+  \qquad z = 1{,}96,
+\end{equation}
+em que $\hat{p}$ é a proporção observada em $n$ imagens. Diferente do intervalo normal, ele não sai de $[0,1]$ e se
+comporta bem com amostras pequenas e proporções perto de 0 ou de 1. Para comparar tarefas com acasos diferentes
+(1/101, 1/6 ou 1/2), usamos também a \emph{acurácia acima do acaso}, $(\text{acurácia} - a)/(1 - a)$, em que $a$ é
+a acurácia do acaso: ela vale 0 no acaso e 1 no acerto perfeito.
+
+\paragraph{Comparação entre os modelos.} Como os dois VLMs veem as mesmas imagens, a comparação é pareada: o teste de
+McNemar exato \parencite{mcnemar1947} considera só as imagens em que um modelo acerta e o outro erra, e testa, com
+uma distribuição binomial de parâmetro 1/2, se essas discordâncias são equilibradas.
+
+\paragraph{Execução e custo.} Os notebooks rodaram no Google Colab, nas GPUs NVIDIA A100 (notebooks 02 e 04) e L4
+(notebooks 03 e 05), com Python 3.13, PyTorch 2.14 e Transformers 5.22. Cada resposta é gravada num arquivo de
+progresso, para que uma sessão interrompida seja retomada sem refazer o que já foi avaliado. O custo de cada modelo
+é medido pelo tempo por imagem (mediana, sem a chamada de aquecimento) e pela memória de GPU (pesos e pico).
+
+\subsection{Desenho dos experimentos}
+\label{sec:desenho}
+
+\paragraph{Reconhecimento de comida (notebook 02).} Uma imagem de cada uma das 101 classes da partição de validação
+do Food-101. O prompt lista os nomes das 101 classes e pede as três mais prováveis, em ordem (conjunto fechado); as
+métricas são o acerto no top-1 e no top-3 e o F1 macro.
+
+\paragraph{Itens faltantes (notebook 03).} A ideia é remover de uma foto real um item cuja máscara é conhecida e
+perguntar ao VLM se o item está presente, tanto na foto original (resposta certa: sim) quanto na editada (resposta
+certa: não). No Brazilian Food Images, sorteamos 5 pares imagem--máscara por classe (\amostraBrz{} pares); o item
+removido é o da classe. No FoodSeg103, sorteamos \amostraFs{} imagens e removemos o maior item com pelo menos 2\% da
+área. O SAM recebe como prompt a caixa da máscara de referência; o IoU entre a máscara do SAM e a de referência é,
+portanto, um limite superior da qualidade da segmentação. A máscara do SAM é dilatada em 9~pixels e, se cobrir menos
+de 90\% da máscara de referência, o par sai da avaliação, porque a foto editada ainda mostraria parte do item (ficaram
+\incluidosBrz{} e \incluidosFs{} pares). O item é removido de duas formas: \emph{pixel zeroing} (a região fica preta) e
+\emph{inpainting} (512~px, 30 passos, com o nome do item no prompt negativo); em ambos os casos, só a região da
+máscara muda, e o resto da foto fica idêntico (Figura~\ref{fig:edicoes}). A classe positiva é ``item faltando''.
+Uma demonstração qualitativa, em 5 pares de classes diferentes, repete a pergunta no formato de um pedido com três
+itens esperados.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{03_edit_examples}
+  \caption{Omissão sintética de um item: a foto original, a máscara usada (SAM, dilatada) e as duas edições
+  (\emph{pixel zeroing} e \emph{inpainting}), em dois exemplos do Brazilian Food Images (em cima) e dois do FoodSeg103.}
+  \label{fig:edicoes}
+\end{figure}
+
+\paragraph{Imagens geradas por IA (notebook 04).} No conjunto principal, sorteamos 100 classes do Food-101 e, para cada
+uma, pegamos uma foto real e geramos uma imagem com o SDXL (prompt \emph{``a photo of \{prato\}, food photography''},
+1.024~px, 30 passos); como as duas classes cobrem os mesmos pratos, o assunto da imagem não ajuda a separá-las
+(Figura~\ref{fig:sdxl}). Para a generalização, usamos 100 imagens autênticas (só as de 300×300~px) e 100 geradas do
+AiGen-FoodReview, cujas imagens sintéticas vieram do DALL-E 2. Como os metadados separavam as classes nos arquivos
+brutos, todas as imagens passam pela mesma normalização: recorte quadrado central, redução para 384~px (Food-101) ou
+224~px (AiGen), sempre reduzindo as duas classes, e gravação em JPEG de qualidade 90, sem metadados. Os baselines
+clássicos são (i) regras de metadados (``sem EXIF $\Rightarrow$ gerada'' e ``não JPEG $\Rightarrow$ gerada''),
+aplicadas antes e depois da normalização, e (ii) o espectro radial de Fourier, isto é, a potência média em 64 anéis
+de frequência, seguindo a análise espectral de \textcite{durall2020upconv}, com uma regressão logística avaliada por
+validação cruzada estratificada em 5 partes e também treinada num dataset e testada no outro.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{04_examples}
+  \caption{O mesmo prato em foto real (Food-101, em cima) e gerado pelo SDXL (embaixo), depois da normalização.}
+  \label{fig:sdxl}
+\end{figure}
+
+\paragraph{Cozimento e qualidade (notebook 05).} No steak\_doneness, cada região anotada vira um recorte (a caixa da
+região com 10\% de margem), desde que o menor lado da caixa tenha pelo menos 64~px. A avaliação usa 17 recortes de
+cada um dos 6 pontos, sorteados das partições de validação e teste do dataset (\nSteak{} recortes;
+Figura~\ref{fig:steak}); o VLM escolhe um dos 6 pontos. Como o ponto é uma escala ordenada, além da acurácia exata
+medimos o acerto ``±1 ponto'' (aceitando o ponto vizinho) e o erro médio em níveis. Nas frutas, avaliamos 6 imagens
+de cada uma das 16 classes (\nFrutas{} imagens; metade frescas e metade estragadas), com o nome da fruta no prompt. O
+baseline é uma regressão logística sobre 56 atributos de cor (histogramas de matiz, saturação e brilho, mais a média e
+o desvio de cada canal), calculados só nos pixels da região no caso do steak; ele é treinado em imagens que não
+entram na avaliação (a partição de treino do steak\_doneness e as outras 224 imagens de frutas).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{05_steak_examples}
+  \caption{Recortes avaliados no steak\_doneness, dois por ponto, do mais cru (\emph{blue rare}, à esquerda) ao mais
+  passado (\emph{well done}, à direita).}
+  \label{fig:steak}
+\end{figure}
+
+\paragraph{Benchmark (notebook 06).} O notebook 06 não roda modelos: ele recalcula todas as acurácias a partir das
+previsões salvas pelos notebooks 02 a 05, confere cada uma com as tabelas desses notebooks e monta a tabela única do
+benchmark, a comparação entre os modelos e a análise de custo.
 
 % ======================================================================================================================
 \section{Resultados e discussão}
@@ -61,7 +192,7 @@ cada eixo; baselines; ferramentas e ambiente de execução.]}
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\textwidth]{06_benchmark_accuracy.png}
+  \includegraphics[width=\textwidth]{06_benchmark_accuracy}
   \caption{Acurácia dos dois VLMs por tarefa, com os intervalos de Wilson de 95\%, o acaso (traço cinza) e o
   baseline clássico treinado (X preto). Fonte: \texttt{figures/06\_benchmark\_accuracy.png}.}
   \label{fig:benchmark}
