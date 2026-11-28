@@ -1,0 +1,109 @@
+method,truth,pred,count
+baseline HSV,blue rare,blue rare,6
+baseline HSV,blue rare,rare,5
+baseline HSV,blue rare,medium rare,5
+baseline HSV,blue rare,medium,0
+baseline HSV,blue rare,medium well,1
+baseline HSV,blue rare,well done,0
+baseline HSV,rare,blue rare,0
+baseline HSV,rare,rare,8
+baseline HSV,rare,medium rare,6
+baseline HSV,rare,medium,3
+baseline HSV,rare,medium well,0
+baseline HSV,rare,well done,0
+baseline HSV,medium rare,blue rare,1
+baseline HSV,medium rare,rare,3
+baseline HSV,medium rare,medium rare,5
+baseline HSV,medium rare,medium,6
+baseline HSV,medium rare,medium well,2
+baseline HSV,medium rare,well done,0
+baseline HSV,medium,blue rare,3
+baseline HSV,medium,rare,2
+baseline HSV,medium,medium rare,2
+baseline HSV,medium,medium,3
+baseline HSV,medium,medium well,5
+baseline HSV,medium,well done,2
+baseline HSV,medium well,blue rare,1
+baseline HSV,medium well,rare,0
+baseline HSV,medium well,medium rare,1
+baseline HSV,medium well,medium,4
+baseline HSV,medium well,medium well,7
+baseline HSV,medium well,well done,4
+baseline HSV,well done,blue rare,0
+baseline HSV,well done,rare,2
+baseline HSV,well done,medium rare,1
+baseline HSV,well done,medium,3
+baseline HSV,well done,medium well,4
+baseline HSV,well done,well done,7
+qwen3-vl-8b,blue rare,blue rare,0
+qwen3-vl-8b,blue rare,rare,0
+qwen3-vl-8b,blue rare,medium rare,17
+qwen3-vl-8b,blue rare,medium,0
+qwen3-vl-8b,blue rare,medium well,0
+qwen3-vl-8b,blue rare,well done,0
+qwen3-vl-8b,rare,blue rare,0
+qwen3-vl-8b,rare,rare,1
+qwen3-vl-8b,rare,medium rare,16
+qwen3-vl-8b,rare,medium,0
+qwen3-vl-8b,rare,medium well,0
+qwen3-vl-8b,rare,well done,0
+qwen3-vl-8b,medium rare,blue rare,0
+qwen3-vl-8b,medium rare,rare,0
+qwen3-vl-8b,medium rare,medium rare,17
+qwen3-vl-8b,medium rare,medium,0
+qwen3-vl-8b,medium rare,medium well,0
+qwen3-vl-8b,medium rare,well done,0
+qwen3-vl-8b,medium,blue rare,0
+qwen3-vl-8b,medium,rare,0
+qwen3-vl-8b,medium,medium rare,16
+qwen3-vl-8b,medium,medium,1
+qwen3-vl-8b,medium,medium well,0
+qwen3-vl-8b,medium,well done,0
+qwen3-vl-8b,medium well,blue rare,0
+qwen3-vl-8b,medium well,rare,0
+qwen3-vl-8b,medium well,medium rare,14
+qwen3-vl-8b,medium well,medium,3
+qwen3-vl-8b,medium well,medium well,0
+qwen3-vl-8b,medium well,well done,0
+qwen3-vl-8b,well done,blue rare,0
+qwen3-vl-8b,well done,rare,0
+qwen3-vl-8b,well done,medium rare,12
+qwen3-vl-8b,well done,medium,4
+qwen3-vl-8b,well done,medium well,0
+qwen3-vl-8b,well done,well done,1
+qwen3-vl-4b,blue rare,blue rare,0
+qwen3-vl-4b,blue rare,rare,0
+qwen3-vl-4b,blue rare,medium rare,17
+qwen3-vl-4b,blue rare,medium,0
+qwen3-vl-4b,blue rare,medium well,0
+qwen3-vl-4b,blue rare,well done,0
+qwen3-vl-4b,rare,blue rare,0
+qwen3-vl-4b,rare,rare,0
+qwen3-vl-4b,rare,medium rare,17
+qwen3-vl-4b,rare,medium,0
+qwen3-vl-4b,rare,medium well,0
+qwen3-vl-4b,rare,well done,0
+qwen3-vl-4b,medium rare,blue rare,0
+qwen3-vl-4b,medium rare,rare,0
+qwen3-vl-4b,medium rare,medium rare,17
+qwen3-vl-4b,medium rare,medium,0
+qwen3-vl-4b,medium rare,medium well,0
+qwen3-vl-4b,medium rare,well done,0
+qwen3-vl-4b,medium,blue rare,0
+qwen3-vl-4b,medium,rare,0
+qwen3-vl-4b,medium,medium rare,17
+qwen3-vl-4b,medium,medium,0
+qwen3-vl-4b,medium,medium well,0
+qwen3-vl-4b,medium,well done,0
+qwen3-vl-4b,medium well,blue rare,0
+qwen3-vl-4b,medium well,rare,0
+qwen3-vl-4b,medium well,medium rare,17
+qwen3-vl-4b,medium well,medium,0
+qwen3-vl-4b,medium well,medium well,0
+qwen3-vl-4b,medium well,well done,0
+qwen3-vl-4b,well done,blue rare,0
+qwen3-vl-4b,well done,rare,0
+qwen3-vl-4b,well done,medium rare,16
+qwen3-vl-4b,well done,medium,1
+qwen3-vl-4b,well done,medium well,0
+qwen3-vl-4b,well done,well done,0

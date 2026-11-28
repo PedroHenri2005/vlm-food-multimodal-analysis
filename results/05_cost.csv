@@ -1,0 +1,3 @@
+model,n_calls,seconds_median,seconds_p95,gpu_mem_peak_gb,weights_gb,gpu
+qwen3-vl-4b,198,0.495,0.524,9.02,8.88,NVIDIA L4
+qwen3-vl-8b,198,0.65,0.7,17.7,17.53,NVIDIA L4

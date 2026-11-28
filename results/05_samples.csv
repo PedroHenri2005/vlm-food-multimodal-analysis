@@ -1,0 +1,199 @@
+dataset,key,region_id,image_id,label,min_side,fruit
+steak,steak|r000,test/images-48-_jpg.rf.a5eefecf7fcdc27228c40b6a3015dbf4.jpg#163,test/images-48-_jpg.rf.a5eefecf7fcdc27228c40b6a3015dbf4.jpg,blue rare,229.0,
+steak,steak|r001,valid/images-318-_jpg.rf.36fa7a5c3419408bfdcc08cb71c9cb3d.jpg#342,valid/images-318-_jpg.rf.36fa7a5c3419408bfdcc08cb71c9cb3d.jpg,blue rare,64.0,
+steak,steak|r002,valid/images-214-_jpg.rf.e67b951eef568443c1170a5a6f6de2d3.jpg#172,valid/images-214-_jpg.rf.e67b951eef568443c1170a5a6f6de2d3.jpg,blue rare,82.0,
+steak,steak|r003,valid/images-69-_jpg.rf.09c745afc3a2e135c62f07c758579293.jpg#346,valid/images-69-_jpg.rf.09c745afc3a2e135c62f07c758579293.jpg,blue rare,409.0,
+steak,steak|r004,valid/images-100-_jpg.rf.e41148b7ab4e31dd38ad947708f8d0a4.jpg#322,valid/images-100-_jpg.rf.e41148b7ab4e31dd38ad947708f8d0a4.jpg,blue rare,362.0,
+steak,steak|r005,valid/images-21-_jpg.rf.354eecbdc18a4b83216dd0d454d80861.jpg#185,valid/images-21-_jpg.rf.354eecbdc18a4b83216dd0d454d80861.jpg,blue rare,251.0,
+steak,steak|r006,valid/images-4-_jpg.rf.c6c617ef40201721ae4b16e76900ca43.jpg#56,valid/images-4-_jpg.rf.c6c617ef40201721ae4b16e76900ca43.jpg,blue rare,259.0,
+steak,steak|r007,valid/images-12-_jpg.rf.efd30caf3d6c538ea5f02e2eefceb9a5.jpg#399,valid/images-12-_jpg.rf.efd30caf3d6c538ea5f02e2eefceb9a5.jpg,blue rare,225.0,
+steak,steak|r008,test/images-36-_jpg.rf.baf9f9c50be2f2d0ed2da4f7cef6409d.jpg#146,test/images-36-_jpg.rf.baf9f9c50be2f2d0ed2da4f7cef6409d.jpg,blue rare,196.0,
+steak,steak|r009,valid/images-11-_jpg.rf.8d1f9aef2170b6546ca7f9fc82fb2d10.jpg#400,valid/images-11-_jpg.rf.8d1f9aef2170b6546ca7f9fc82fb2d10.jpg,blue rare,406.0,
+steak,steak|r010,test/images-49-_jpg.rf.9a834a1fb62b6d077077722d5df977e9.jpg#17,test/images-49-_jpg.rf.9a834a1fb62b6d077077722d5df977e9.jpg,blue rare,198.0,
+steak,steak|r011,test/images-18-_jpg.rf.57eaf890854ee515dde933b096c0ec51.jpg#33,test/images-18-_jpg.rf.57eaf890854ee515dde933b096c0ec51.jpg,blue rare,457.0,
+steak,steak|r012,valid/images-35-_jpg.rf.a4e98a8d80fb03b7042cd3db2c396ce7.jpg#238,valid/images-35-_jpg.rf.a4e98a8d80fb03b7042cd3db2c396ce7.jpg,blue rare,509.0,
+steak,steak|r013,valid/images-83-_jpg.rf.4e1abb84bb008acb6dd0ab906406dbb2.jpg#306,valid/images-83-_jpg.rf.4e1abb84bb008acb6dd0ab906406dbb2.jpg,blue rare,226.0,
+steak,steak|r014,valid/images-77-_jpg.rf.45c4579bfa007dc6b377e6baaf5b3f21.jpg#328,valid/images-77-_jpg.rf.45c4579bfa007dc6b377e6baaf5b3f21.jpg,blue rare,286.0,
+steak,steak|r015,test/images-36-_jpg.rf.baf9f9c50be2f2d0ed2da4f7cef6409d.jpg#147,test/images-36-_jpg.rf.baf9f9c50be2f2d0ed2da4f7cef6409d.jpg,blue rare,173.0,
+steak,steak|r016,test/images-29-_jpg.rf.4a54fe9a3a84d836e43f1379f2d360dd.jpg#37,test/images-29-_jpg.rf.4a54fe9a3a84d836e43f1379f2d360dd.jpg,blue rare,259.0,
+steak,steak|r017,valid/images-488-_jpg.rf.759f692c91537a71d7bf9615a47dc3ce.jpg#16,valid/images-488-_jpg.rf.759f692c91537a71d7bf9615a47dc3ce.jpg,rare,138.0,
+steak,steak|r018,valid/images-14-_jpg.rf.a4666464305b7a3dc444066f13168c79.jpg#326,valid/images-14-_jpg.rf.a4666464305b7a3dc444066f13168c79.jpg,rare,322.0,
+steak,steak|r019,valid/images-484-_jpg.rf.e47a41a2de72fb317fe0fa6b479954dc.jpg#69,valid/images-484-_jpg.rf.e47a41a2de72fb317fe0fa6b479954dc.jpg,rare,168.0,
+steak,steak|r020,valid/images-30-_jpg.rf.88665fe3d40b669f674b8e0bbe94fd3a.jpg#39,valid/images-30-_jpg.rf.88665fe3d40b669f674b8e0bbe94fd3a.jpg,rare,66.0,
+steak,steak|r021,test/images-230-_jpg.rf.7eaa1126ca0c1a2706aa7831168eb446.jpg#169,test/images-230-_jpg.rf.7eaa1126ca0c1a2706aa7831168eb446.jpg,rare,417.0,
+steak,steak|r022,valid/images-83-_jpg.rf.1b23531fc19bb3948d448b0784be7c0f.jpg#182,valid/images-83-_jpg.rf.1b23531fc19bb3948d448b0784be7c0f.jpg,rare,125.0,
+steak,steak|r023,valid/images-59-_jpg.rf.e5ef5067ea33cd2d903671f02d71afe2.jpg#368,valid/images-59-_jpg.rf.e5ef5067ea33cd2d903671f02d71afe2.jpg,rare,108.0,
+steak,steak|r024,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg#223,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg,rare,86.0,
+steak,steak|r025,test/images-243-_jpg.rf.b6bacf49869678795260e950fb77d211.jpg#177,test/images-243-_jpg.rf.b6bacf49869678795260e950fb77d211.jpg,rare,68.0,
+steak,steak|r026,valid/images-30-_jpg.rf.88665fe3d40b669f674b8e0bbe94fd3a.jpg#40,valid/images-30-_jpg.rf.88665fe3d40b669f674b8e0bbe94fd3a.jpg,rare,97.0,
+steak,steak|r027,test/images-24-_jpg.rf.d5162721de13a58812a3bed2555218db.jpg#149,test/images-24-_jpg.rf.d5162721de13a58812a3bed2555218db.jpg,rare,111.0,
+steak,steak|r028,valid/images-445-_jpg.rf.6c8e212244a795b556e04283f4288445.jpg#369,valid/images-445-_jpg.rf.6c8e212244a795b556e04283f4288445.jpg,rare,135.0,
+steak,steak|r029,test/images-399-_jpg.rf.13b353bac8d73e7bd5718d341bab657c.jpg#5,test/images-399-_jpg.rf.13b353bac8d73e7bd5718d341bab657c.jpg,rare,345.0,
+steak,steak|r030,test/images-399-_jpg.rf.13b353bac8d73e7bd5718d341bab657c.jpg#6,test/images-399-_jpg.rf.13b353bac8d73e7bd5718d341bab657c.jpg,rare,193.0,
+steak,steak|r031,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg#192,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg,rare,147.0,
+steak,steak|r032,valid/images-470-_jpg.rf.c15b55b3b3e2bdf6e176f17357df66be.jpg#128,valid/images-470-_jpg.rf.c15b55b3b3e2bdf6e176f17357df66be.jpg,rare,70.0,
+steak,steak|r033,valid/images-21-_jpg.rf.225b931155b59c2ffeb3348aa8eeaeef.jpg#178,valid/images-21-_jpg.rf.225b931155b59c2ffeb3348aa8eeaeef.jpg,rare,114.0,
+steak,steak|r034,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg#193,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg,medium rare,191.0,
+steak,steak|r035,valid/images-490-_jpg.rf.72451c156e0d96b13f68fb32ba0ca79b.jpg#110,valid/images-490-_jpg.rf.72451c156e0d96b13f68fb32ba0ca79b.jpg,medium rare,116.0,
+steak,steak|r036,valid/images-159-_jpg.rf.0f74b0b54a21e1734fcd3351a64f6cec.jpg#49,valid/images-159-_jpg.rf.0f74b0b54a21e1734fcd3351a64f6cec.jpg,medium rare,131.0,
+steak,steak|r037,valid/images-375-_jpg.rf.18c5353294984da60f9a4926ffe85499.jpg#96,valid/images-375-_jpg.rf.18c5353294984da60f9a4926ffe85499.jpg,medium rare,109.0,
+steak,steak|r038,valid/images-24-_jpg.rf.ddaf70a556a57e7709b73c75a1c46115.jpg#304,valid/images-24-_jpg.rf.ddaf70a556a57e7709b73c75a1c46115.jpg,medium rare,196.0,
+steak,steak|r039,test/images-439-_jpg.rf.d6977641c9eb1fcb11879be8fd1daff8.jpg#159,test/images-439-_jpg.rf.d6977641c9eb1fcb11879be8fd1daff8.jpg,medium rare,181.0,
+steak,steak|r040,valid/images-58-_jpg.rf.a81b714ade186b63c17f49d7478236ad.jpg#387,valid/images-58-_jpg.rf.a81b714ade186b63c17f49d7478236ad.jpg,medium rare,91.0,
+steak,steak|r041,valid/images-490-_jpg.rf.72451c156e0d96b13f68fb32ba0ca79b.jpg#113,valid/images-490-_jpg.rf.72451c156e0d96b13f68fb32ba0ca79b.jpg,medium rare,171.0,
+steak,steak|r042,test/images-231-_jpg.rf.974ea626d8c2091e3c4de2ba489ab874.jpg#134,test/images-231-_jpg.rf.974ea626d8c2091e3c4de2ba489ab874.jpg,medium rare,137.0,
+steak,steak|r043,valid/images-290-_jpg.rf.e833a7eadcf640965f6a2bda634f3b78.jpg#24,valid/images-290-_jpg.rf.e833a7eadcf640965f6a2bda634f3b78.jpg,medium rare,138.0,
+steak,steak|r044,test/images-65-_jpg.rf.61149b82d32d5c7801a26a18c7360f2b.jpg#50,test/images-65-_jpg.rf.61149b82d32d5c7801a26a18c7360f2b.jpg,medium rare,176.0,
+steak,steak|r045,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg#191,valid/images-450-_jpg.rf.1eadfcfcb0d0f0837ab6476e0bd62684.jpg,medium rare,66.0,
+steak,steak|r046,valid/images-307-_jpg.rf.a0392ef7c3055d16e546d0cc9b20d6f4.jpg#278,valid/images-307-_jpg.rf.a0392ef7c3055d16e546d0cc9b20d6f4.jpg,medium rare,74.0,
+steak,steak|r047,test/images-439-_jpg.rf.d6977641c9eb1fcb11879be8fd1daff8.jpg#158,test/images-439-_jpg.rf.d6977641c9eb1fcb11879be8fd1daff8.jpg,medium rare,203.0,
+steak,steak|r048,valid/images-40-_jpg.rf.9e588ad1c730010761fedf213f21f73c.jpg#18,valid/images-40-_jpg.rf.9e588ad1c730010761fedf213f21f73c.jpg,medium rare,436.0,
+steak,steak|r049,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg#224,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg,medium rare,105.0,
+steak,steak|r050,valid/images-54-_jpg.rf.f6fb17a09318d9770a341973bbc81530.jpg#282,valid/images-54-_jpg.rf.f6fb17a09318d9770a341973bbc81530.jpg,medium rare,154.0,
+steak,steak|r051,valid/images-419-_jpg.rf.ba2628cacf41a6a407b0536ca18c8681.jpg#310,valid/images-419-_jpg.rf.ba2628cacf41a6a407b0536ca18c8681.jpg,medium,81.0,
+steak,steak|r052,test/images-413-_jpg.rf.ed92f5df8416d3823e30c99d8852fd4a.jpg#65,test/images-413-_jpg.rf.ed92f5df8416d3823e30c99d8852fd4a.jpg,medium,67.0,
+steak,steak|r053,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg#296,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg,medium,75.0,
+steak,steak|r054,test/images-271-_jpg.rf.5e83f760adb69c5f1a753a76d97c4acc.jpg#85,test/images-271-_jpg.rf.5e83f760adb69c5f1a753a76d97c4acc.jpg,medium,92.0,
+steak,steak|r055,valid/images-20-_jpg.rf.57ce504bd918508e749f3e4a80b992b3.jpg#301,valid/images-20-_jpg.rf.57ce504bd918508e749f3e4a80b992b3.jpg,medium,333.0,
+steak,steak|r056,valid/images-158-_jpg.rf.5af1c1447eb250be38e35aec8f4fea02.jpg#337,valid/images-158-_jpg.rf.5af1c1447eb250be38e35aec8f4fea02.jpg,medium,306.0,
+steak,steak|r057,test/images-68-_jpg.rf.8f24e28b35c72e63365516e56d4a48a2.jpg#124,test/images-68-_jpg.rf.8f24e28b35c72e63365516e56d4a48a2.jpg,medium,120.0,
+steak,steak|r058,test/images-187-_jpg.rf.71dbafe459b06455594309925d32f21a.jpg#4,test/images-187-_jpg.rf.71dbafe459b06455594309925d32f21a.jpg,medium,154.0,
+steak,steak|r059,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg#294,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg,medium,104.0,
+steak,steak|r060,test/images-373-_jpg.rf.164232a62977feb1d7e0f33029aa221e.jpg#179,test/images-373-_jpg.rf.164232a62977feb1d7e0f33029aa221e.jpg,medium,253.0,
+steak,steak|r061,test/images-24-_jpg.rf.d5162721de13a58812a3bed2555218db.jpg#151,test/images-24-_jpg.rf.d5162721de13a58812a3bed2555218db.jpg,medium,141.0,
+steak,steak|r062,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg#293,valid/images-394-_jpg.rf.0e3e41cb49d2482fa81de9a4c0813930.jpg,medium,99.0,
+steak,steak|r063,test/images-288-_jpg.rf.7d54fc26eed9c747062f25725cf9df2f.jpg#107,test/images-288-_jpg.rf.7d54fc26eed9c747062f25725cf9df2f.jpg,medium,68.0,
+steak,steak|r064,test/images-288-_jpg.rf.7d54fc26eed9c747062f25725cf9df2f.jpg#111,test/images-288-_jpg.rf.7d54fc26eed9c747062f25725cf9df2f.jpg,medium,87.0,
+steak,steak|r065,valid/images-445-_jpg.rf.6c8e212244a795b556e04283f4288445.jpg#375,valid/images-445-_jpg.rf.6c8e212244a795b556e04283f4288445.jpg,medium,67.0,
+steak,steak|r066,valid/images-327-_jpg.rf.78a23a1b2224dfdbbb55119a7e8a9d69.jpg#197,valid/images-327-_jpg.rf.78a23a1b2224dfdbbb55119a7e8a9d69.jpg,medium,83.0,
+steak,steak|r067,valid/images-290-_jpg.rf.e833a7eadcf640965f6a2bda634f3b78.jpg#25,valid/images-290-_jpg.rf.e833a7eadcf640965f6a2bda634f3b78.jpg,medium,164.0,
+steak,steak|r068,test/images-428-_jpg.rf.2554a52f63eb3f3d285631d3ffce7bf5.jpg#91,test/images-428-_jpg.rf.2554a52f63eb3f3d285631d3ffce7bf5.jpg,medium well,69.0,
+steak,steak|r069,valid/images-259-_jpg.rf.86b346592077749ff2bb432fa1158693.jpg#118,valid/images-259-_jpg.rf.86b346592077749ff2bb432fa1158693.jpg,medium well,92.0,
+steak,steak|r070,valid/images-278-_jpg.rf.0b4885947ef171134982d55bf22c390f.jpg#74,valid/images-278-_jpg.rf.0b4885947ef171134982d55bf22c390f.jpg,medium well,116.0,
+steak,steak|r071,valid/images-495-_jpg.rf.2df50c48fae25fabb21fae386c6b98e3.jpg#103,valid/images-495-_jpg.rf.2df50c48fae25fabb21fae386c6b98e3.jpg,medium well,67.0,
+steak,steak|r072,test/images-230-_jpg.rf.7eaa1126ca0c1a2706aa7831168eb446.jpg#170,test/images-230-_jpg.rf.7eaa1126ca0c1a2706aa7831168eb446.jpg,medium well,149.0,
+steak,steak|r073,valid/images-286-_jpg.rf.10954cbf34dc5bff412563615e17d8f4.jpg#85,valid/images-286-_jpg.rf.10954cbf34dc5bff412563615e17d8f4.jpg,medium well,474.0,
+steak,steak|r074,test/images-17-_jpg.rf.2f1ca1644d03ed1ffda3906a864ce9d1.jpg#152,test/images-17-_jpg.rf.2f1ca1644d03ed1ffda3906a864ce9d1.jpg,medium well,66.0,
+steak,steak|r075,test/images-359-_jpg.rf.92ad83436cc39846f587e61605bf0833.jpg#36,test/images-359-_jpg.rf.92ad83436cc39846f587e61605bf0833.jpg,medium well,77.0,
+steak,steak|r076,test/images-413-_jpg.rf.ed92f5df8416d3823e30c99d8852fd4a.jpg#63,test/images-413-_jpg.rf.ed92f5df8416d3823e30c99d8852fd4a.jpg,medium well,72.0,
+steak,steak|r077,test/images-391-_jpg.rf.0629f6b73e85641d6162f32940490873.jpg#168,test/images-391-_jpg.rf.0629f6b73e85641d6162f32940490873.jpg,medium well,86.0,
+steak,steak|r078,valid/images-341-_jpg.rf.3e5739f4164fcd5e92436cf948e3f89c.jpg#205,valid/images-341-_jpg.rf.3e5739f4164fcd5e92436cf948e3f89c.jpg,medium well,75.0,
+steak,steak|r079,valid/images-327-_jpg.rf.78a23a1b2224dfdbbb55119a7e8a9d69.jpg#196,valid/images-327-_jpg.rf.78a23a1b2224dfdbbb55119a7e8a9d69.jpg,medium well,133.0,
+steak,steak|r080,valid/images-249-_jpg.rf.70996c897d0285668a2965ec932c715b.jpg#274,valid/images-249-_jpg.rf.70996c897d0285668a2965ec932c715b.jpg,medium well,153.0,
+steak,steak|r081,test/images-428-_jpg.rf.2554a52f63eb3f3d285631d3ffce7bf5.jpg#90,test/images-428-_jpg.rf.2554a52f63eb3f3d285631d3ffce7bf5.jpg,medium well,67.0,
+steak,steak|r082,test/images-25-_jpg.rf.570c2adf8d9ec29c0aa9696c75a9b671.jpg#162,test/images-25-_jpg.rf.570c2adf8d9ec29c0aa9696c75a9b671.jpg,medium well,177.0,
+steak,steak|r083,valid/images-307-_jpg.rf.a0392ef7c3055d16e546d0cc9b20d6f4.jpg#276,valid/images-307-_jpg.rf.a0392ef7c3055d16e546d0cc9b20d6f4.jpg,medium well,82.0,
+steak,steak|r084,test/images-25-_jpg.rf.570c2adf8d9ec29c0aa9696c75a9b671.jpg#160,test/images-25-_jpg.rf.570c2adf8d9ec29c0aa9696c75a9b671.jpg,medium well,320.0,
+steak,steak|r085,test/images-86-_jpg.rf.eebf1328155ef8038b191d074cf9d83a.jpg#116,test/images-86-_jpg.rf.eebf1328155ef8038b191d074cf9d83a.jpg,well done,74.0,
+steak,steak|r086,valid/images-119-_jpg.rf.e23746c7cfa44f0241c7838300e2ff28.jpg#106,valid/images-119-_jpg.rf.e23746c7cfa44f0241c7838300e2ff28.jpg,well done,311.0,
+steak,steak|r087,valid/images-136-_jpg.rf.cc02eb234e9990260f94ee45d2ba94d2.jpg#213,valid/images-136-_jpg.rf.cc02eb234e9990260f94ee45d2ba94d2.jpg,well done,297.0,
+steak,steak|r088,valid/images-128-_jpg.rf.e6eb9bcef6f32290b78346c1115444d1.jpg#319,valid/images-128-_jpg.rf.e6eb9bcef6f32290b78346c1115444d1.jpg,well done,262.0,
+steak,steak|r089,valid/images-139-_jpg.rf.9ab977843c5bade4ff5a2069f296437e.jpg#401,valid/images-139-_jpg.rf.9ab977843c5bade4ff5a2069f296437e.jpg,well done,312.0,
+steak,steak|r090,valid/images-308-_jpg.rf.5f3dbf2364df181902682a78fd269b63.jpg#408,valid/images-308-_jpg.rf.5f3dbf2364df181902682a78fd269b63.jpg,well done,91.0,
+steak,steak|r091,test/images-86-_jpg.rf.eebf1328155ef8038b191d074cf9d83a.jpg#114,test/images-86-_jpg.rf.eebf1328155ef8038b191d074cf9d83a.jpg,well done,136.0,
+steak,steak|r092,valid/images-112-_jpg.rf.3f8cd66a271f3c7b5a1fe621f55d0fa5.jpg#258,valid/images-112-_jpg.rf.3f8cd66a271f3c7b5a1fe621f55d0fa5.jpg,well done,113.0,
+steak,steak|r093,valid/images-417-_jpg.rf.3df8708849fc77da186e27e938edaf7e.jpg#289,valid/images-417-_jpg.rf.3df8708849fc77da186e27e938edaf7e.jpg,well done,80.0,
+steak,steak|r094,valid/images-134-_jpg.rf.5231be9fa160dc167de0dae208bd0994.jpg#404,valid/images-134-_jpg.rf.5231be9fa160dc167de0dae208bd0994.jpg,well done,85.0,
+steak,steak|r095,test/images-122-_jpg.rf.7184ecbf6e213b5d15dfd1c7cb7567ff.jpg#18,test/images-122-_jpg.rf.7184ecbf6e213b5d15dfd1c7cb7567ff.jpg,well done,116.0,
+steak,steak|r096,valid/images-257-_jpg.rf.78209c9d03d64a66f4b3bbd49c680122.jpg#324,valid/images-257-_jpg.rf.78209c9d03d64a66f4b3bbd49c680122.jpg,well done,167.0,
+steak,steak|r097,valid/images-128-_jpg.rf.e6eb9bcef6f32290b78346c1115444d1.jpg#321,valid/images-128-_jpg.rf.e6eb9bcef6f32290b78346c1115444d1.jpg,well done,138.0,
+steak,steak|r098,valid/images-257-_jpg.rf.78209c9d03d64a66f4b3bbd49c680122.jpg#325,valid/images-257-_jpg.rf.78209c9d03d64a66f4b3bbd49c680122.jpg,well done,242.0,
+steak,steak|r099,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg#227,valid/images-261-_jpg.rf.232ef5f3d5d65724bd38c45e395638b9.jpg,well done,89.0,
+steak,steak|r100,test/images-142-_jpg.rf.702cacf680b5eabbfa447397f86b9aea.jpg#126,test/images-142-_jpg.rf.702cacf680b5eabbfa447397f86b9aea.jpg,well done,229.0,
+steak,steak|r101,valid/images-308-_jpg.rf.5f3dbf2364df181902682a78fd269b63.jpg#406,valid/images-308-_jpg.rf.5f3dbf2364df181902682a78fd269b63.jpg,well done,103.0,
+fruits,fruit|FreshApple_017,,FreshApple_017,fresh,,apple
+fruits,fruit|FreshApple_019,,FreshApple_019,fresh,,apple
+fruits,fruit|FreshApple_011,,FreshApple_011,fresh,,apple
+fruits,fruit|FreshApple_018,,FreshApple_018,fresh,,apple
+fruits,fruit|FreshApple_013,,FreshApple_013,fresh,,apple
+fruits,fruit|FreshApple_006,,FreshApple_006,fresh,,apple
+fruits,fruit|FreshBanana_037,,FreshBanana_037,fresh,,banana
+fruits,fruit|FreshBanana_039,,FreshBanana_039,fresh,,banana
+fruits,fruit|FreshBanana_031,,FreshBanana_031,fresh,,banana
+fruits,fruit|FreshBanana_038,,FreshBanana_038,fresh,,banana
+fruits,fruit|FreshBanana_033,,FreshBanana_033,fresh,,banana
+fruits,fruit|FreshBanana_026,,FreshBanana_026,fresh,,banana
+fruits,fruit|FreshGrape_057,,FreshGrape_057,fresh,,grape
+fruits,fruit|FreshGrape_059,,FreshGrape_059,fresh,,grape
+fruits,fruit|FreshGrape_051,,FreshGrape_051,fresh,,grape
+fruits,fruit|FreshGrape_058,,FreshGrape_058,fresh,,grape
+fruits,fruit|FreshGrape_053,,FreshGrape_053,fresh,,grape
+fruits,fruit|FreshGrape_046,,FreshGrape_046,fresh,,grape
+fruits,fruit|FreshGuava_077,,FreshGuava_077,fresh,,guava
+fruits,fruit|FreshGuava_079,,FreshGuava_079,fresh,,guava
+fruits,fruit|FreshGuava_071,,FreshGuava_071,fresh,,guava
+fruits,fruit|FreshGuava_078,,FreshGuava_078,fresh,,guava
+fruits,fruit|FreshGuava_073,,FreshGuava_073,fresh,,guava
+fruits,fruit|FreshGuava_066,,FreshGuava_066,fresh,,guava
+fruits,fruit|FreshJujube_097,,FreshJujube_097,fresh,,jujube
+fruits,fruit|FreshJujube_099,,FreshJujube_099,fresh,,jujube
+fruits,fruit|FreshJujube_091,,FreshJujube_091,fresh,,jujube
+fruits,fruit|FreshJujube_098,,FreshJujube_098,fresh,,jujube
+fruits,fruit|FreshJujube_093,,FreshJujube_093,fresh,,jujube
+fruits,fruit|FreshJujube_086,,FreshJujube_086,fresh,,jujube
+fruits,fruit|FreshOrange_117,,FreshOrange_117,fresh,,orange
+fruits,fruit|FreshOrange_119,,FreshOrange_119,fresh,,orange
+fruits,fruit|FreshOrange_111,,FreshOrange_111,fresh,,orange
+fruits,fruit|FreshOrange_118,,FreshOrange_118,fresh,,orange
+fruits,fruit|FreshOrange_113,,FreshOrange_113,fresh,,orange
+fruits,fruit|FreshOrange_106,,FreshOrange_106,fresh,,orange
+fruits,fruit|FreshPomegranate_137,,FreshPomegranate_137,fresh,,pomegranate
+fruits,fruit|FreshPomegranate_139,,FreshPomegranate_139,fresh,,pomegranate
+fruits,fruit|FreshPomegranate_131,,FreshPomegranate_131,fresh,,pomegranate
+fruits,fruit|FreshPomegranate_138,,FreshPomegranate_138,fresh,,pomegranate
+fruits,fruit|FreshPomegranate_133,,FreshPomegranate_133,fresh,,pomegranate
+fruits,fruit|FreshPomegranate_126,,FreshPomegranate_126,fresh,,pomegranate
+fruits,fruit|FreshStrawberry_157,,FreshStrawberry_157,fresh,,strawberry
+fruits,fruit|FreshStrawberry_159,,FreshStrawberry_159,fresh,,strawberry
+fruits,fruit|FreshStrawberry_151,,FreshStrawberry_151,fresh,,strawberry
+fruits,fruit|FreshStrawberry_158,,FreshStrawberry_158,fresh,,strawberry
+fruits,fruit|FreshStrawberry_153,,FreshStrawberry_153,fresh,,strawberry
+fruits,fruit|FreshStrawberry_146,,FreshStrawberry_146,fresh,,strawberry
+fruits,fruit|RottenApple_177,,RottenApple_177,rotten,,apple
+fruits,fruit|RottenApple_179,,RottenApple_179,rotten,,apple
+fruits,fruit|RottenApple_171,,RottenApple_171,rotten,,apple
+fruits,fruit|RottenApple_178,,RottenApple_178,rotten,,apple
+fruits,fruit|RottenApple_173,,RottenApple_173,rotten,,apple
+fruits,fruit|RottenApple_166,,RottenApple_166,rotten,,apple
+fruits,fruit|RottenBanana_197,,RottenBanana_197,rotten,,banana
+fruits,fruit|RottenBanana_199,,RottenBanana_199,rotten,,banana
+fruits,fruit|RottenBanana_191,,RottenBanana_191,rotten,,banana
+fruits,fruit|RottenBanana_198,,RottenBanana_198,rotten,,banana
+fruits,fruit|RottenBanana_193,,RottenBanana_193,rotten,,banana
+fruits,fruit|RottenBanana_186,,RottenBanana_186,rotten,,banana
+fruits,fruit|RottenGrape_217,,RottenGrape_217,rotten,,grape
+fruits,fruit|RottenGrape_219,,RottenGrape_219,rotten,,grape
+fruits,fruit|RottenGrape_211,,RottenGrape_211,rotten,,grape
+fruits,fruit|RottenGrape_218,,RottenGrape_218,rotten,,grape
+fruits,fruit|RottenGrape_213,,RottenGrape_213,rotten,,grape
+fruits,fruit|RottenGrape_206,,RottenGrape_206,rotten,,grape
+fruits,fruit|RottenGuava_237,,RottenGuava_237,rotten,,guava
+fruits,fruit|RottenGuava_239,,RottenGuava_239,rotten,,guava
+fruits,fruit|RottenGuava_231,,RottenGuava_231,rotten,,guava
+fruits,fruit|RottenGuava_238,,RottenGuava_238,rotten,,guava
+fruits,fruit|RottenGuava_233,,RottenGuava_233,rotten,,guava
+fruits,fruit|RottenGuava_226,,RottenGuava_226,rotten,,guava
+fruits,fruit|RottenJujube_257,,RottenJujube_257,rotten,,jujube
+fruits,fruit|RottenJujube_259,,RottenJujube_259,rotten,,jujube
+fruits,fruit|RottenJujube_251,,RottenJujube_251,rotten,,jujube
+fruits,fruit|RottenJujube_258,,RottenJujube_258,rotten,,jujube
+fruits,fruit|RottenJujube_253,,RottenJujube_253,rotten,,jujube
+fruits,fruit|RottenJujube_246,,RottenJujube_246,rotten,,jujube
+fruits,fruit|RottenOrange_277,,RottenOrange_277,rotten,,orange
+fruits,fruit|RottenOrange_279,,RottenOrange_279,rotten,,orange
+fruits,fruit|RottenOrange_271,,RottenOrange_271,rotten,,orange
+fruits,fruit|RottenOrange_278,,RottenOrange_278,rotten,,orange
+fruits,fruit|RottenOrange_273,,RottenOrange_273,rotten,,orange
+fruits,fruit|RottenOrange_266,,RottenOrange_266,rotten,,orange
+fruits,fruit|RottenPomegranate_297,,RottenPomegranate_297,rotten,,pomegranate
+fruits,fruit|RottenPomegranate_299,,RottenPomegranate_299,rotten,,pomegranate
+fruits,fruit|RottenPomegranate_291,,RottenPomegranate_291,rotten,,pomegranate
+fruits,fruit|RottenPomegranate_298,,RottenPomegranate_298,rotten,,pomegranate
+fruits,fruit|RottenPomegranate_293,,RottenPomegranate_293,rotten,,pomegranate
+fruits,fruit|RottenPomegranate_286,,RottenPomegranate_286,rotten,,pomegranate
+fruits,fruit|RottenStrawberry_317,,RottenStrawberry_317,rotten,,strawberry
+fruits,fruit|RottenStrawberry_319,,RottenStrawberry_319,rotten,,strawberry
+fruits,fruit|RottenStrawberry_311,,RottenStrawberry_311,rotten,,strawberry
+fruits,fruit|RottenStrawberry_318,,RottenStrawberry_318,rotten,,strawberry
+fruits,fruit|RottenStrawberry_313,,RottenStrawberry_313,rotten,,strawberry
+fruits,fruit|RottenStrawberry_306,,RottenStrawberry_306,rotten,,strawberry
