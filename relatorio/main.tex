@@ -38,13 +38,72 @@
 
 % ======================================================================================================================
 \begin{abstract}
-\textit{[Resumo --- redigido por último, na etapa 4.]}
+Este trabalho investiga se \emph{Vision-Language Models} (VLMs) abertos são viáveis, sem nenhum treino, para
+analisar imagens de comida em situações típicas de \emph{food delivery}. Avaliamos o Qwen3-VL-8B e o Qwen3-VL-4B em
+nove tarefas montadas a partir de seis datasets públicos e organizadas em quatro eixos: reconhecimento do prato,
+itens faltantes, imagens geradas por IA e cozimento e qualidade. Todas as tarefas seguem o mesmo protocolo: saída em
+JSON validada, decodificação gulosa, intervalos de confiança de Wilson, comparação pareada entre os modelos pelo teste
+de McNemar e, quando possível, um baseline clássico treinado. Os VLMs foram bem quando a resposta está visível e tem
+nome. Eles reconheceram o prato entre 101 classes em \accRecOito{} (8B) e \accRecQuatro{} (4B) das imagens e
+perceberam a remoção de um item na maior parte das fotos editadas (recall de \recallRangeBrz{} no Brazilian Food
+Images), embora com alarmes falsos nas fotos originais. Também identificaram frutas estragadas com \accFrutasOito{} e
+\accFrutasQuatro{} de acurácia, acima de um baseline de cor treinado. Por outro lado, falharam na detecção de imagens
+geradas pelo DALL-E 2 (\accAigenOito{} e \accAigenQuatro{}, perto do acaso, por um viés para a resposta ``real'') e no
+ponto da carne (\accSteakOito{} e \accSteakQuatro{}, no nível do acaso). Nessas duas tarefas, baselines simples
+treinados foram melhores, e uma análise de sensibilidade ao prompt indicou que as falhas são do modelo, e não da
+formulação da pergunta. O 4B acertou tanto quanto o 8B, ou mais, com metade da memória de GPU. Concluímos que os VLMs
+são viáveis como componente de um sistema nas tarefas de reconhecimento visual, mas não substituem modelos
+especializados em gradações finas nem na detecção de imagens sintéticas.
+
+\medskip
+\noindent\textbf{Palavras-chave:} \emph{vision-language models}; aprendizado \emph{zero-shot}; imagens de comida;
+imagens geradas por IA; avaliação de modelos.
 \end{abstract}
 
 % ======================================================================================================================
 \section{Introdução}
 \label{sec:introducao}
-\textit{[Contexto, motivação, pergunta de pesquisa e os três eixos --- etapa 4.]}
+Imagens de comida aparecem em vários pontos de um serviço de \emph{food delivery}: nas fotos dos pratos do cardápio,
+nas fotos que os clientes publicam nas avaliações e na conferência visual de um pedido. Analisar essas imagens de
+forma automática envolve perguntas diferentes: qual é o prato, se está faltando algum item, se a foto é real ou foi
+gerada por IA, se a comida está no ponto ou em bom estado. A abordagem clássica treina um modelo supervisionado para
+cada pergunta, como um classificador de pratos \parencite{rokhva2024mobilenet} ou um detector de objetos para os
+itens \parencite{redmon2016yolo}. Esses modelos são rápidos e precisos, mas cada um exige um conjunto de dados
+rotulado para a sua tarefa e só responde àquilo para que foi treinado.
+
+Os \emph{Vision-Language Models} (VLMs) oferecem uma alternativa. Treinados com grandes volumes de imagens e textos
+\parencite{radford2021clip} e ajustados para seguir instruções \parencite{liu2023llava}, eles respondem em linguagem
+natural a perguntas sobre uma imagem. Assim, um mesmo modelo, sem treino adicional (\emph{zero-shot}), poderia
+atender a todas as perguntas acima, bastando mudar o \emph{prompt}. A literatura já indica os limites dessa promessa.
+\textcite{romerotapiador2025vlm} avaliaram seis VLMs no reconhecimento de alimentos para avaliação nutricional: os
+melhores modelos foram bem no reconhecimento, mas todos caíram bastante ao identificar o modo de preparo, e os
+modelos abertos ficaram atrás dos comerciais. \textcite{goz2026hybrid} usam um VLM como segundo estágio de um
+classificador treinado, acionado só quando o classificador tem pouca confiança. Ao mesmo tempo, modelos de difusão
+já geram imagens de comida realistas \parencite{koh2025synthetic}, e há conjuntos de dados que reúnem avaliações e
+imagens de restaurantes geradas por máquina \parencite{gambetti2024aigen}. Nos trabalhos revisados, porém, nenhum
+avaliou VLMs em itens faltantes, em imagens geradas por IA ou no estado da comida, nem comparou essas tarefas num
+mesmo protocolo.
+
+Este trabalho investiga a pergunta: \textbf{os VLMs são viáveis para analisar imagens de comida em situações típicas
+de \emph{food delivery}?} A pergunta é desdobrada em um eixo de base e três eixos de aplicação:
+\begin{itemize}
+  \item \textbf{reconhecimento de comida} (base): o VLM identifica o prato?
+  \item \textbf{itens faltantes}: o VLM percebe que um item do prato foi removido?
+  \item \textbf{imagens geradas por IA}: o VLM distingue uma foto real de uma imagem sintética?
+  \item \textbf{cozimento e qualidade}: o VLM reconhece o ponto de uma carne e uma fruta estragada?
+\end{itemize}
+
+Avaliamos dois VLMs abertos de tamanhos diferentes, o Qwen3-VL-8B e o Qwen3-VL-4B, em nove tarefas construídas com
+seis datasets públicos. Usamos um protocolo único, com intervalos de confiança, comparação pareada entre os modelos e,
+quando possível, um baseline clássico treinado. Medimos também o custo de cada modelo, em tempo e em memória de GPU.
+As contribuições do trabalho são: (i) um benchmark reprodutível dos quatro eixos, com o código e os resultados num
+repositório público; (ii) a comparação dos VLMs com o acaso e com baselines treinados simples, que mostra em quais
+tarefas o \emph{zero-shot} é suficiente; e (iii) uma análise de sensibilidade ao \emph{prompt} nas tarefas em que os
+VLMs falharam, para separar o limite do modelo do efeito da formulação da pergunta.
+
+O texto está organizado assim: a Seção~\ref{sec:metodos} descreve os dados, os modelos, o protocolo e o desenho de
+cada eixo; a Seção~\ref{sec:resultados} apresenta e discute os resultados; a Seção~\ref{sec:conclusao} responde à
+pergunta e aponta limitações e próximos passos; e a Seção~\ref{sec:historico} traz o histórico das atividades.
 
 % ======================================================================================================================
 \section{Materiais e métodos}
@@ -273,8 +332,8 @@ Ao reler o prompt original do ponto da carne, notamos que o exemplo de formato d
 \emph{medium rare}, o que pode ancorar o modelo nessa resposta. A análise de sensibilidade testou quatro variações,
 todas com um exemplo neutro: só o exemplo neutro, as opções em ordem aleatória, uma descrição da cor do interior
 antes da resposta e a definição de cada ponto pela cor. A ancoragem existe: no 8B, só trocar o exemplo reduziu a
-fração de respostas \emph{medium rare} de \sensSteakMrOitoVA{} para \sensSteakMrOitoVB{}. Mas a acurácia quase não
-mudou. O melhor caso foi o 8B com as definições, \sensSteakAccOitoVE{} \sensSteakCiOitoVE{}, usando os
+fração de respostas \emph{medium rare} de \sensSteakMrOitoVA{} para \sensSteakMrOitoVB{}. Mas a acurácia mudou pouco
+(de \sensSteakAccOitoVA{} para \sensSteakAccOitoVB{}). O melhor caso foi o 8B com as definições, \sensSteakAccOitoVE{} \sensSteakCiOitoVE{}, usando os
 \sensSteakLevelsOitoVE{} pontos, sem diferença significativa em relação ao prompt original (p = \sensSteakPOitoVE{}) e
 ainda abaixo do baseline de cor treinado (\baseSteak{}). O 4B continuou concentrado em \emph{medium rare} em todas as
 variações (\sensSteakMrRangeQuatro{} das respostas), com acurácia de \sensSteakAccRangeQuatro{}. Nenhuma das
@@ -348,7 +407,42 @@ treinar classificadores \parencite{koh2025synthetic}, e o desempenho caiu para p
 % ======================================================================================================================
 \section{Conclusão}
 \label{sec:conclusao}
-\textit{[Etapa 4: resposta à pergunta de viabilidade, limitações e próximos passos.]}
+A resposta à pergunta de pesquisa depende da tarefa. Sem nenhum treino, os VLMs avaliados são viáveis para
+\textbf{reconhecer o prato} (\accRecOito{} e \accRecQuatro{} de acerto entre 101 classes), \textbf{perceber um item
+que sumiu do prato} (recall de \recallRangeBrz{} no Brazilian Food Images e de \recallRangeFs{} no FoodSeg103) e
+\textbf{identificar frutas estragadas} (\accFrutasOito{} e \accFrutasQuatro{}, acima do baseline de cor treinado, com
+\baseFrutas{}). No caso dos itens faltantes, há uma ressalva: os modelos também acusaram a falta de itens que estavam
+no prato, e só \origRangeBrz{} (Brazilian) e \origRangeFs{} (FoodSeg103) das fotos originais foram aceitas como
+completas. Os VLMs \textbf{não são viáveis}, neste formato, como \textbf{detectores de imagens geradas por IA} (perto
+do acaso com o DALL-E 2) nem para \textbf{avaliar o ponto de cozimento} (no nível do acaso). Nessas duas tarefas,
+baselines simples treinados foram melhores, e a mudança do \emph{prompt} não alterou o desempenho. Entre os dois
+modelos, o \textbf{Qwen3-VL-4B} tem o melhor custo-benefício: acertou tanto quanto o 8B, ou mais, e ocupa metade da
+memória de GPU.
+
+Na prática, os resultados sugerem usar o VLM como um \textbf{componente} de um sistema, e não como substituto de
+modelos especializados. Nas tarefas de reconhecimento, ele dispensa a coleta de rótulos. Nas gradações finas e na
+detecção de imagens sintéticas, um modelo treinado para a tarefa continua necessário. Do ponto de vista de método,
+fica a lição de que um exemplo de formato com um valor preenchido pode ancorar as respostas do modelo. Por isso,
+prompts de avaliação devem usar exemplos neutros e ser fixados antes de ver os resultados.
+
+\paragraph{Limitações.} As amostras são pequenas (de 96 a 200 imagens por tarefa), e os intervalos de confiança
+são, por isso, largos. Nenhuma tarefa usa fotos reais de pedidos: os itens faltantes foram removidos
+artificialmente, e as imagens de IA vêm de só dois geradores. Avaliamos uma única família de modelos, em dois
+tamanhos, e a sensibilidade ao \emph{prompt} foi testada só nas duas tarefas em que os VLMs falharam. Alguns
+confundidores conhecidos limitam a leitura dos resultados: o estilo profissional das imagens do SDXL, a baixa
+resolução de parte dos recortes de carne, o fundo de estúdio das fotos de frutas e os rótulos comunitários do
+steak\_doneness. O custo foi medido em duas GPUs, com uma imagem por vez e sem otimizações de inferência.
+
+\paragraph{Próximos passos.} Os próximos passos são:
+\begin{itemize}
+  \item testar a sensibilidade ao \emph{prompt} em todas as tarefas;
+  \item avaliar outras famílias de VLMs, abertas e comerciais;
+  \item usar fotos reais de pedidos e de pratos servidos, com rótulos de especialistas;
+  \item testar poucos exemplos no \emph{prompt} (\emph{few-shot}) ou ajuste fino nas tarefas em que o
+    \emph{zero-shot} falhou;
+  \item montar um sistema híbrido com roteamento por confiança, como o de \textcite{goz2026hybrid}, em que um
+    classificador especializado decide quando tem confiança e o VLM entra nos casos difíceis.
+\end{itemize}
 
 % ======================================================================================================================
 \section{Histórico de atividades}
