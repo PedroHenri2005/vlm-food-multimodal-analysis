@@ -1,0 +1,366 @@
+% Slides do vídeo de apresentação --- MAC0215 (Atividade Curricular em Pesquisa), IME-USP, 2º semestre de 2026.
+% Os números e as figuras vêm do relatório: antes de compilar, rode `python relatorio/gerar_tabelas.py` na raiz do
+% repositório (ele gera relatorio/tabelas/numeros.tex e copia as figuras para relatorio/figuras/).
+% Compilação (dentro de apresentacao/): pdflatex slides.tex (duas vezes).
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+
+\input{../relatorio/tabelas/numeros.tex}
+\graphicspath{{../relatorio/figuras/}}
+
+% ---------------------------------------------------------------------------------------------------------------------
+% Visual: tema padrão, limpo, com as cores das figuras (azul = 8B, laranja = 4B)
+\definecolor{azul}{HTML}{1F5FA8}
+\definecolor{laranja}{HTML}{E07B00}
+\definecolor{escuro}{HTML}{1E2A38}
+\definecolor{cinza}{HTML}{6B7785}
+\definecolor{verde}{HTML}{2E7D32}
+\definecolor{vermelho}{HTML}{C62828}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{frametitle}{fg=escuro}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+\setbeamercolor{structure}{fg=azul}
+\setbeamercolor{normal text}{fg=escuro}
+\setbeamertemplate{itemize items}{\textcolor{azul}{\small$\blacktriangleright$}}
+\setbeamertemplate{footline}{%
+  \hspace{1em}\textcolor{cinza}{\scriptsize Pedro Henrique Rocha de Jesus \;·\; MAC0215 \;·\; IME-USP}%
+  \hfill\textcolor{cinza}{\scriptsize\insertframenumber/\inserttotalframenumber}\hspace{1em}\vspace{0.6em}}
+
+\newcommand{\oito}[1]{\textcolor{azul}{\textbf{#1}}}
+\newcommand{\quatro}[1]{\textcolor{laranja}{\textbf{#1}}}
+\newcommand{\bom}[1]{\textcolor{verde}{\textbf{#1}}}
+\newcommand{\ruim}[1]{\textcolor{vermelho}{\textbf{#1}}}
+\newcommand{\fonte}[1]{\par\vfill\textcolor{cinza}{\scriptsize #1}}
+\newcommand{\totalcomp}{\the\numexpr\sensSteakNComp+\sensAigenNComp\relax}
+
+\tikzset{
+  caixa/.style={draw=azul, rounded corners=3pt, line width=0.8pt, align=center, inner sep=6pt, fill=azul!6},
+  seta/.style={-{Stealth[length=7pt]}, line width=1pt, draw=cinza},
+}
+
+\begin{document}
+
+% =====================================================================================================================
+% 1. Título
+\begin{frame}[plain]
+  \vspace{1.2cm}
+  {\Large\bfseries\color{escuro} Os \emph{Vision-Language Models} são viáveis para analisar\\[2pt]
+  imagens de comida em \emph{food delivery}?\par}
+  \vspace{0.5cm}
+  {\large\color{cinza} Análise multimodal com VLMs abertos, sem nenhum treino\par}
+  \vspace{1.2cm}
+  {\bfseries Pedro Henrique Rocha de Jesus}\par
+  \vspace{2pt}
+  {\small MAC0215 -- Atividade Curricular em Pesquisa \;·\; IME-USP \;·\; 2º semestre de 2026}\par
+  \vfill
+  {\small\color{cinza} github.com/PedroHenri2005/vlm-food-multimodal-analysis}
+  \vspace{0.6cm}
+\end{frame}
+
+% =====================================================================================================================
+% 2. Contexto
+\begin{frame}{Imagens de comida em \emph{food delivery}}
+  \centering
+  \vspace{0.3cm}
+  \begin{tikzpicture}[node distance=0.5cm and 0.5cm]
+    \node[caixa, text width=5.4cm, minimum height=1.4cm] (a) {\textbf{Qual é o prato?}\\[-1pt]\small foto do cardápio ou da avaliação};
+    \node[caixa, text width=5.4cm, minimum height=1.4cm, right=of a] (b) {\textbf{Falta algum item?}\\[-1pt]\small conferência visual do pedido};
+    \node[caixa, text width=5.4cm, minimum height=1.4cm, below=of a] (c) {\textbf{A foto é real ou gerada por IA?}\\[-1pt]\small fotos publicadas em avaliações};
+    \node[caixa, text width=5.4cm, minimum height=1.4cm, below=of b] (d) {\textbf{A comida está no ponto? Está boa?}\\[-1pt]\small cozimento e qualidade};
+  \end{tikzpicture}
+
+  \vspace{0.8cm}
+  \raggedright
+  \textbf{Abordagem clássica:} um modelo treinado para cada pergunta (classificador, detector de objetos), cada um
+  com o seu conjunto de dados rotulado.
+\end{frame}
+
+% =====================================================================================================================
+% 3. O que é um VLM
+\begin{frame}{O que é um \emph{Vision-Language Model} (VLM)}
+  \centering
+  \vspace{0.1cm}
+  \begin{tikzpicture}[node distance=0.9cm]
+    \node[caixa, text width=2.2cm, minimum height=1.5cm] (img) {\textbf{foto}\\\small de um prato};
+    \node[caixa, text width=4.6cm, minimum height=1.5cm, below=0.35cm of img.south west, anchor=north west] (txt)
+      {\small\ttfamily Is there white rice in the photo? Answer with a JSON object.};
+    \node[caixa, fill=laranja!12, draw=laranja, text width=2.4cm, minimum height=1.6cm, right=2.6cm of img, yshift=-0.85cm] (vlm)
+      {\textbf{VLM}\\\small Qwen3-VL};
+    \node[caixa, fill=verde!8, draw=verde, text width=3.9cm, minimum height=1.2cm, right=of vlm] (out)
+      {\ttfamily\{"present": false\}};
+    \draw[seta] (img.east) -- (vlm.west);
+    \draw[seta] (txt.east) -- (vlm.west);
+    \draw[seta] (vlm) -- (out);
+  \end{tikzpicture}
+
+  \vspace{0.4cm}
+  \raggedright
+  \begin{itemize}
+    \item Treinado com imagens e textos; responde em linguagem natural a perguntas sobre uma imagem.
+    \item \textbf{\emph{Zero-shot}:} o mesmo modelo, sem treino adicional; só muda a pergunta.
+    \item Literatura: VLMs vão bem no reconhecimento de alimentos, mas caem no modo de preparo
+      (Romero-Tapiador et al., 2025).
+    \item \textbf{Lacuna:} itens faltantes, imagens geradas por IA e estado da comida.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 4. Pergunta e eixos
+\begin{frame}{A pergunta e os quatro eixos}
+  \begin{center}
+    \fcolorbox{azul}{azul!6}{\parbox{0.86\textwidth}{\centering\large\vspace{4pt}
+      Os VLMs são viáveis para analisar imagens de comida\\em situações típicas de \emph{food delivery}?\vspace{4pt}}}
+  \end{center}
+  \vspace{0.3cm}
+  \centering
+  \begin{tikzpicture}[node distance=0.3cm]
+    \node[caixa, text width=2.75cm, minimum height=1.6cm] (e0) {\small\textcolor{cinza}{base}\\\textbf{Reconhecimento}\\\small qual é o prato?};
+    \node[caixa, text width=2.75cm, minimum height=1.6cm, right=of e0] (e1) {\small\textcolor{cinza}{eixo 1}\\\textbf{Itens faltantes}\\\small algo sumiu?};
+    \node[caixa, text width=2.75cm, minimum height=1.6cm, right=of e1] (e2) {\small\textcolor{cinza}{eixo 2}\\\textbf{Imagens de IA}\\\small real ou gerada?};
+    \node[caixa, text width=2.75cm, minimum height=1.6cm, right=of e2] (e3) {\small\textcolor{cinza}{eixo 3}\\\textbf{Cozimento}\\\small ponto e frescor};
+  \end{tikzpicture}
+
+  \vspace{0.6cm}
+  \raggedright
+  \textbf{Modelos:} \oito{Qwen3-VL-8B} e \quatro{Qwen3-VL-4B} --- abertos, dois tamanhos, \textbf{sem nenhum treino}.
+\end{frame}
+
+% =====================================================================================================================
+% 5. Organização
+\begin{frame}{Como organizamos: um notebook por questão}
+  \centering
+  \vspace{0.1cm}
+  \begin{tikzpicture}[node distance=0.18cm, every node/.append style={inner sep=4pt}]
+    \node[caixa, text width=2.5cm, minimum height=1.1cm] (n1) {\textbf{01}\\\small análise exploratória};
+    \node[caixa, text width=3.4cm, right=1.0cm of n1, yshift=1.2cm] (n2) {\textbf{02} \small reconhecimento};
+    \node[caixa, text width=3.4cm, below=of n2] (n3) {\textbf{03} \small itens faltantes};
+    \node[caixa, text width=3.4cm, below=of n3] (n4) {\textbf{04} \small imagens de IA};
+    \node[caixa, text width=3.4cm, below=of n4] (n5) {\textbf{05} \small cozimento e qualidade};
+    \node[caixa, fill=laranja!12, draw=laranja, text width=2.5cm, minimum height=1.1cm, right=1.0cm of n1, xshift=4.4cm] (n6)
+      {\textbf{06}\\\small benchmark};
+    \foreach \n in {n2,n3,n4,n5} { \draw[seta] (n1.east) -- (\n.west); \draw[seta] (\n.east) -- (n6.west); }
+  \end{tikzpicture}
+
+  \vspace{0.3cm}
+  \raggedright
+  \textbf{Protocolo comum a todos os eixos:}
+  \begin{itemize}
+    \item as mesmas imagens para os dois modelos (semente fixa);
+    \item resposta em JSON validada (inválida = erro), decodificação determinística;
+    \item intervalo de Wilson (95\%), teste de McNemar e um baseline treinado simples.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 6. Dados
+\begin{frame}{Os dados: seis datasets públicos}
+  \centering
+  \vspace{0.2cm}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{llr}
+    \toprule
+    \textbf{Dataset} & \textbf{Eixo} & \textbf{Imagens no dataset} \\
+    \midrule
+    Food-101 & reconhecimento; imagens de IA & \nimgFood \\
+    Brazilian Food Images & itens faltantes & \nimgBrazilianFoodImages \\
+    FoodSeg103 & itens faltantes & \nimgFoodSeg \\
+    AiGen-FoodReview & imagens de IA (DALL-E 2) & \nimgAiGenFoodReview \\
+    steak\_doneness & ponto da carne & \nimgsteakdoneness \\
+    Fresh and Rotten Fruits & frescor de frutas & \nimgFreshandRottenFruits \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.7cm}
+  \raggedright
+  \begin{itemize}
+    \item Cada avaliação usa uma amostra de 96 a 200 imagens; os notebooks baixam os dados.
+    \item Imagens geradas pelo SDXL a partir das mesmas classes do Food-101.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 7. Reconhecimento
+\begin{frame}{Base: reconhecimento do prato (101 classes)}
+  \vspace{0.4cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \centering
+      {\small Qwen3-VL-8B}\\[2pt]
+      {\fontsize{40}{44}\selectfont\oito{\accRecOito}}\\[4pt]
+      {\small IC 95\%: \ciRecOito}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      {\small Qwen3-VL-4B}\\[2pt]
+      {\fontsize{40}{44}\selectfont\quatro{\accRecQuatro}}\\[4pt]
+      {\small IC 95\%: \ciRecQuatro}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.9cm}
+  \begin{itemize}
+    \item Um palpite ao acaso acertaria \chanceRec; entre as três primeiras respostas: \extraRecOito{} e \extraRecQuatro.
+    \item Os erros são entre pratos parecidos: \emph{prime rib} $\to$ \emph{steak}, \emph{ramen} $\to$ \emph{pho}.
+    \item \bom{A tarefa ``fácil''} dos VLMs, sem nenhum treino.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 8. Itens faltantes: método
+\begin{frame}{Itens faltantes: como criamos o item que falta}
+  \begin{columns}[c]
+    \begin{column}{0.49\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{03_edit_examples}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \small
+      \begin{enumerate}
+        \item O \textbf{SAM} segmenta um item do prato.
+        \item O item é removido de duas formas:\\
+          \textbf{\emph{pixel zeroing}} (fica preto) ou\\
+          \textbf{\emph{inpainting}} (a difusão preenche).
+        \item Pergunta ao VLM: \emph{``o item X está na foto?''}
+          \begin{itemize}
+            \item original $\to$ certo: \textbf{sim}
+            \item editada $\to$ certo: \textbf{não}
+          \end{itemize}
+      \end{enumerate}
+      \vspace{0.3cm}
+      {\small Só entram pares em que a máscara cobre $\ge$\,90\%~do item:
+      \incluidosBrz{} (Brazilian) e \incluidosFs{} (FoodSeg103).}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =====================================================================================================================
+% 9. Itens faltantes: resultado
+\begin{frame}{Itens faltantes: percebe o que sumiu, mas dá alarmes falsos}
+  \centering
+  \includegraphics[width=0.92\textwidth]{03_accuracy_by_condition}
+
+  \vspace{0.2cm}
+  \raggedright
+  \begin{itemize}
+    \item \bom{Fotos editadas:} recall de \recallRangeBrz{} (Brazilian) e \recallRangeFs{} (FoodSeg103).
+    \item \ruim{Fotos originais:} só \origRangeBrz{} e \origRangeFs{} foram aceitas como completas.
+    \item Os dois modelos empatam; as duas formas de edição também.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 10. Imagens de IA
+\begin{frame}{Imagens geradas por IA: depende do gerador}
+  \centering
+  \includegraphics[width=0.98\textwidth]{04_comparison}
+
+  \vspace{0.1cm}
+  \raggedright
+  \begin{itemize}
+    \item \textbf{Armadilha:} nos arquivos brutos, ``não é JPEG $\Rightarrow$ gerada'' acerta \rawFormatAigen.
+      Normalizamos todas as imagens.
+    \item SDXL: \oito{\accSdxlOito} e \quatro{\accSdxlQuatro}. \quad DALL-E 2: \oito{\accAigenOito} e \quatro{\accAigenQuatro}
+      (acaso: 50\%).
+    \item \ruim{Viés para ``real'':} no DALL-E 2, o 8B disse ``gerada'' em só \aiRateAigenOito{} das imagens.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 11. Cozimento e qualidade
+\begin{frame}{Cozimento e qualidade: o ponto da carne falha, as frutas não}
+  \centering
+  \includegraphics[width=0.98\textwidth]{05_steak_confusion}
+
+  \raggedright
+  \begin{itemize}
+    \item \ruim{Ponto da carne:} \emph{medium rare} em \mediumRareOito{} e \mediumRareQuatro{} de \nSteak{} recortes;
+      acurácia de \accSteakOito{} e \accSteakQuatro{} (acaso: \chanceSteak). Baseline de cor: \baseSteak.
+    \item \bom{Frutas (fresca $\times$ estragada):} \oito{\accFrutasOito} e \quatro{\accFrutasQuatro},
+      acima do baseline de cor treinado (\baseFrutas).
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 12. Sensibilidade ao prompt
+\begin{frame}{Foi culpa do prompt?}
+  \centering
+  \includegraphics[width=0.98\textwidth]{06_prompt_sensitivity}
+
+  \raggedright
+  \begin{itemize}
+    \item O exemplo de formato do prompt já trazia \emph{medium rare}: com um exemplo neutro, essa resposta caiu de
+      \sensSteakMrOitoVA{} para \sensSteakMrOitoVB{} no 8B, mas a acurácia mudou pouco
+      (\sensSteakAccOitoVA{} $\to$ \sensSteakAccOitoVB).
+    \item Melhor variação: \sensSteakAccOitoVE{} --- ainda abaixo do baseline de cor (\baseSteak).
+    \item Nenhuma das \totalcomp{} comparações sobrevive à correção de Bonferroni: \textbf{a falha é do modelo}.
+  \end{itemize}
+\end{frame}
+
+% =====================================================================================================================
+% 13. Visão geral e custo
+\begin{frame}{Visão geral: as nove tarefas e o custo}
+  \begin{columns}[c]
+    \begin{column}{0.66\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{06_benchmark_accuracy}
+    \end{column}
+    \begin{column}{0.33\textwidth}
+      \small
+      \textbf{8B $\times$ 4B}
+      \begin{itemize}
+        \item 7 das 9 tarefas: sem diferença significativa.
+        \item 2 a favor do \quatro{4B}, nas imagens de IA.
+      \end{itemize}
+      \vspace{0.3cm}
+      \textbf{Custo}
+      \begin{itemize}
+        \item Memória (pesos): \oito{\pesosOito~GB} $\times$ \quatro{\pesosQuatro~GB}.
+        \item Tempo 4B/8B: $\approx$ 1 na A100; \razaoNBC{} a \razaoNBE{} na L4.
+        \item De 1 a 3 imagens por segundo.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =====================================================================================================================
+% 14. Conclusão
+\begin{frame}{Conclusão: os VLMs são viáveis?}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \bom{Sim, sem nenhum treino, para:}
+      \begin{itemize}
+        \item reconhecer o prato;
+        \item perceber um item faltante\\{\small(com alarmes falsos nas fotos corretas)};
+        \item identificar uma fruta estragada.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \ruim{Não, neste formato, para:}
+      \begin{itemize}
+        \item detectar imagens geradas por IA;
+        \item avaliar o ponto de cozimento.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.5cm}
+  \begin{itemize}
+    \item Usar o VLM como \textbf{componente}, ao lado de modelos especializados; o \quatro{4B} tem o melhor
+      custo-benefício.
+    \item \textbf{Próximos passos:} outras famílias de VLMs, fotos reais de pedidos, poucos exemplos ou ajuste fino,
+      sistema híbrido por confiança.
+  \end{itemize}
+
+  \vfill
+  \centering
+  {\small Código, resultados e relatório: \textbf{github.com/PedroHenri2005/vlm-food-multimodal-analysis}}
+\end{frame}
+
+\end{document}
