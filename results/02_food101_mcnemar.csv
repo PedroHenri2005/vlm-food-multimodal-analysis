@@ -1,0 +1,2 @@
+model_a,model_b,metric,a_only,b_only,p_value
+qwen3-vl-8b,qwen3-vl-4b,top1,3,5,0.7265625

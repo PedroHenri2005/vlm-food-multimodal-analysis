@@ -1,0 +1,15 @@
+model,true_label,pred_top1,count
+qwen3-vl-4b,caprese_salad,bruschetta,1
+qwen3-vl-4b,chicken_quesadilla,tacos,1
+qwen3-vl-4b,escargots,beef_carpaccio,1
+qwen3-vl-4b,filet_mignon,steak,1
+qwen3-vl-4b,prime_rib,steak,1
+qwen3-vl-4b,risotto,greek_salad,1
+qwen3-vl-8b,chocolate_mousse,chocolate_cake,1
+qwen3-vl-8b,crab_cakes,greek_salad,1
+qwen3-vl-8b,croque_madame,eggs_benedict,1
+qwen3-vl-8b,escargots,beef_carpaccio,1
+qwen3-vl-8b,lobster_bisque,french_onion_soup,1
+qwen3-vl-8b,prime_rib,steak,1
+qwen3-vl-8b,ramen,pho,1
+qwen3-vl-8b,risotto,caprese_salad,1
